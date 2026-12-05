@@ -17,7 +17,7 @@ Keep every key, placeholder and line break. Use short, natural labels for button
 
 Missing entries use the English text. When Wardrobe gains new features, export
 a fresh template and add the new keys to your translation. Use English restores
-the default language. The included uk.json is a complete Ukrainian translation.
+the default language.
 
 Import reports use the selected language, including reports for outfits already
 in your wardrobe. Resource names and file paths remain exactly as recorded.

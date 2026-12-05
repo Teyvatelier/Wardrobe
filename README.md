@@ -8,7 +8,7 @@ A Windows desktop wardrobe for Genshin Impact. Import an outfit, preview it on t
 2. Open the downloaded EXE. Select the game installation folder containing `GenshinImpact.exe`.
 3. Choose **Import outfit** and open an outfit ZIP. Choose the options in the fitting room, then add the outfit to your wardrobe. Close the game before enabling or disabling an outfit.
 
-The interface and import reports open in English. Under **Language…**, choose **Load translation…** to use a language file or **Save English template…** to create one. A Ukrainian translation is available in the repository. [Ukrainian JSON](src/SkinSwitchNative/translations/uk.json) · [Translation instructions](src/SkinSwitchNative/translations/README.txt)
+The interface and import reports open in English. Under **Language…**, choose **Load translation…** to use a language file or **Save English template…** to create one. [Translation instructions](src/SkinSwitchNative/translations/README.txt)
 
 For a smaller download on computers with the **.NET 10 Desktop Runtime for Windows x64** already installed, extract **Genshin-Wardrobe-Windows-x64.zip** and run `SkinSwitchNative.exe` from the extracted folder.
 
