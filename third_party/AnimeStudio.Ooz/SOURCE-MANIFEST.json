@@ -1,0 +1,1436 @@
+{
+  "repository": "https://github.com/Escartem/AnimeStudio",
+  "rootTree": "68700c7d885a68a444886bd4b7f7827e77789e12",
+  "files": [
+    {
+      "path": ".clang-format",
+      "gitBlob": "49a249f8d6d5136fbf7f6a4c8432882606e7bbe8",
+      "sha256": "4590a73fe70d590b510b7681c0e086533b0cbc4f2d78148e2198b2cfb703f1c3"
+    },
+    {
+      "path": ".editorconfig",
+      "gitBlob": "8efef9c9fd783858987ff6c587814351e3e461e9",
+      "sha256": "a838b9148381c4bf8d5fec09ed3a1dff63ac8f8f8f51943983d7304a36fb3a80"
+    },
+    {
+      "path": ".gitignore",
+      "gitBlob": "81addbc7aa75faade3e4baca6c981207bcc07ffc",
+      "sha256": "cf47ac262454da6c5133d6bffaf0cbbd1366b68936b121d574515fe2c35e8121"
+    },
+    {
+      "path": "AnimeStudio.Ooz.rc",
+      "gitBlob": "f3ed12df8d9a15a502adf3c3b92980699240a32e",
+      "sha256": "756b1c214c764e0bbfda39e8ccf5590f7a6957c527e6afdcc3c3ae6f591a177a"
+    },
+    {
+      "path": "AnimeStudio.Ooz.vcxproj",
+      "gitBlob": "6cc33b009411781dc634acf410f2a435d035f32f",
+      "sha256": "f7bcbf3d40233164a87910494463fac7b1a55499b5d88ac54e34e28ac4511696"
+    },
+    {
+      "path": "AnimeStudio.Ooz.vcxproj.filters",
+      "gitBlob": "51e179efc6b2c9dc513c8eb80d96f3e4f595c051",
+      "sha256": "4fe8e2f5b7190034c6f3aa3cd1335014a0d111b49529691a660fbf73d37d63d0"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "gitBlob": "918e947174a710ec0cb2717ba1127bc3dffe8b54",
+      "sha256": "3abaef0f543ac5a7fc7d7c1f19a5206427a50e56f0d19cdbc1c25648f30eb012"
+    },
+    {
+      "path": "bitknit.cpp",
+      "gitBlob": "fe48e6bb7b5e4163b7cd0f4d6492d1028fa8bf53",
+      "sha256": "dc2cc2447c8a3a06e125678ee98a829025a8653f7e055f96e7005e29e0ed368c"
+    },
+    {
+      "path": "bits_rev_table.h",
+      "gitBlob": "eb37ac489fb72bb13460d9a65728b82ee8bfaf02",
+      "sha256": "b91de8f4de48a0b7176e1e150acd8edb91bc9cba0a6841d713e9050cb1d94117"
+    },
+    {
+      "path": "bun.cpp",
+      "gitBlob": "e8dd3624dd00f5e9a05354f84b4607b6e9229d8a",
+      "sha256": "e1d54e8c1ddc983449c45ed93e5032e9a97a1aefe43356d353102a69e1af27f4"
+    },
+    {
+      "path": "bun.h",
+      "gitBlob": "08bf134adad5032ee58fff7de1f06387568fb43c",
+      "sha256": "c8cef7c6f93f5a4859c8a1f0a303eb8e82e5e1efda7f2a33c06bcac134fcbdfd"
+    },
+    {
+      "path": "bun_extract_file.cpp",
+      "gitBlob": "8745d8dc57be3b0f4aa1120add6b331d64d0c318",
+      "sha256": "721e38e078e2d4f10cb541c8c53e1d8efcf1ed1fa3cbf6725e363f317226e883"
+    },
+    {
+      "path": "compr_entropy.cpp",
+      "gitBlob": "74ebbd7e42ee33c05f7a15aa07934d7f100ad09b",
+      "sha256": "0165a5ccbd8ffde4ec9002605d7cd9508773fb6bd91414ef4b0ce26ff04621df"
+    },
+    {
+      "path": "compr_entropy.h",
+      "gitBlob": "a9c8ecd3c387aedbd3679d037578d41d3557a476",
+      "sha256": "1396455489e5a805c381e8bdf025cc49896ed4bd1e647fef05dd7eb8e0c697a2"
+    },
+    {
+      "path": "compr_kraken.cpp",
+      "gitBlob": "bb2b0622995df0d88006b18592e4253fc786aa1f",
+      "sha256": "1e285553b45d9f640a124d51f7627979b17e9487418d309fa52c215c48b413d4"
+    },
+    {
+      "path": "compr_kraken.h",
+      "gitBlob": "e5d00d3984dadc13f588a874c5388c5f34b3135d",
+      "sha256": "7052eef5827b49d3ad4dfb09a8afaec942b573e9802ee2649aed45c33778fce1"
+    },
+    {
+      "path": "compr_leviathan.cpp",
+      "gitBlob": "968dfde241dd6ba9748a5616e55ff79dbd1e185a",
+      "sha256": "d881a2562e8002d508c2c6d262af6fdd84e5cd962a3f0fb5b589322b8d0e9e29"
+    },
+    {
+      "path": "compr_leviathan.h",
+      "gitBlob": "a7f5c3f101780c278b02fe441c0c069a6252894d",
+      "sha256": "3782b5daa3a8d417f4152753021dab17bcc70a79c4cb33462ac1c69e0020715c"
+    },
+    {
+      "path": "compr_match_finder.cpp",
+      "gitBlob": "c3f9648a0951f2a4ec7e9a59ac95f84e77caefdf",
+      "sha256": "3a9a094abffe5ed18c482479e11d285c62726620198598021bf475885be9a874"
+    },
+    {
+      "path": "compr_match_finder.h",
+      "gitBlob": "c758205d75860e6bb808235975f1165312d191c6",
+      "sha256": "8b27b016231151d311238b9dd3cc5c9a1095335995f61afd76d0fe8af63b4205"
+    },
+    {
+      "path": "compr_mermaid.cpp",
+      "gitBlob": "f0be1d140983324329047aaebda87b83f79ebca8",
+      "sha256": "461e24075780d40e3a8aa3271eea74284b541302ec8dbad147423b058032f538"
+    },
+    {
+      "path": "compr_mermaid.h",
+      "gitBlob": "1a281a19a016c6db55308b3fce0f415da78d7409",
+      "sha256": "60aba5fa8ec34d5dffb407af1ab281375e63a5512553035efa5d08be1d338ca1"
+    },
+    {
+      "path": "compr_multiarray.cpp",
+      "gitBlob": "ffcad0e130cd70c6c8619430038625e2f756e8c2",
+      "sha256": "9f9fbde7267ee4352f61972d48ffbbc5042f3032c1e028f961058db850e52115"
+    },
+    {
+      "path": "compr_tans.cpp",
+      "gitBlob": "a59822b2f7a8f37efcb9fa6f98203e8e471d4c46",
+      "sha256": "b4f2cdd573e9853f22c5ce614cbcc4c23ae7fdf03df9714b96c883708a5c607b"
+    },
+    {
+      "path": "compr_util.h",
+      "gitBlob": "df99bd6343c64760560415ee80bf55a14a3096a7",
+      "sha256": "13bd5979e3fde65376ee0954d5ba93ed222f688aba38229a56027c047f4749c6"
+    },
+    {
+      "path": "compress.cpp",
+      "gitBlob": "ebd00f9fe39494118b59187db52d15b167418bc1",
+      "sha256": "f157d611d9e6f313b4c3e4c1113161c6abb6104a383c0fccf503682fcda7f559"
+    },
+    {
+      "path": "compress.h",
+      "gitBlob": "7530bf85b5f3b8dcf1015bdac1a8540255396c96",
+      "sha256": "820fb5b016078a2f3c23c02d537791a828cd1e3177ed66d37ee1fc8723d4b478"
+    },
+    {
+      "path": "fnv.cpp",
+      "gitBlob": "8ecf1f97f18a1c18ce786b0dc33e3a47f7af6d77",
+      "sha256": "73100ee0e5954c93b43ac9186e9c929461ed7bd37362c6c913ecb909102b63a1"
+    },
+    {
+      "path": "fnv.h",
+      "gitBlob": "af313a4d90837533ff6214c90928b3441675ef8c",
+      "sha256": "3d726ba322749147eaf8b568f38672c59c5c5ed5acf574ff03277c5c0f0133a0"
+    },
+    {
+      "path": "ggpk_vfs.cpp",
+      "gitBlob": "52e20c77ff85f6976396388fee91175ec782aa34",
+      "sha256": "df90b6620492eedd3daa3d2eae2bfd9c832c16d843f1038c23ecbcb90e4dd20c"
+    },
+    {
+      "path": "ggpk_vfs.h",
+      "gitBlob": "d53f96b547e7fdad134700823c7813c98be3dda8",
+      "sha256": "6068b8f7b2c66dcdd78cf4117b9632b74d1b67f4ecda55d9f6d4d36e6da40f9b"
+    },
+    {
+      "path": "kraken.cpp",
+      "gitBlob": "1ced21a08524e9e68c4ac31c947e8e5e5629c12c",
+      "sha256": "bb208fad85e558839175bdb0993090b3400b1a2a5d56f437aa69c3e192cd0b08"
+    },
+    {
+      "path": "libpoe/CMakeLists.txt",
+      "gitBlob": "a5c5fb9b1a79c990a375354ae76db4fdc93fc5cb",
+      "sha256": "88ba11d635dcd3330766edcfe45ce8495bde1bd9d55ce5aa17aaa6f6c34e153e"
+    },
+    {
+      "path": "libpoe/mio/single_include/mio/mio.hpp",
+      "gitBlob": "95c696c7820709e7fdc443304e44de4661f98bd8",
+      "sha256": "cc08f5e426f117db05fe5710ef85de7b3e7766594306f1385f4fa33d0d9b3769"
+    },
+    {
+      "path": "libpoe/poe/format/ggpk.cpp",
+      "gitBlob": "d9a0b681e5285825d05e3661ef5da768ecfbfc0c",
+      "sha256": "c233ee096bb58004d1e2b4cf7d6d096175add98aa0197c01d915c9cd3555340d"
+    },
+    {
+      "path": "libpoe/poe/format/ggpk.hpp",
+      "gitBlob": "a891fee6f8ab2354d088b930316eef8a9f58c1ce",
+      "sha256": "14b1596f45274d2a030b40b744daceb6da2e4167e538e3c2426bfe409a92e2ed"
+    },
+    {
+      "path": "libpoe/poe/util/install_location.cpp",
+      "gitBlob": "18f06c367d820a41863f13cd9d35e22019de9bd8",
+      "sha256": "121162851cff565b679ce8a6c3db43a066c44b0006c7f42201120f59038ce401"
+    },
+    {
+      "path": "libpoe/poe/util/install_location.hpp",
+      "gitBlob": "a70df32ebf08ec94ce949e61852b968d20a79e65",
+      "sha256": "6e3b0e35cd77f08216f1e0d7c553345ecc0e721f17005d465b142b6eaff605b3"
+    },
+    {
+      "path": "libpoe/poe/util/murmur2.cpp",
+      "gitBlob": "2147cec1f90e3f1281740b9da70ef3d062611778",
+      "sha256": "b1db1e8b360e06a927c6ffe1e4fd96f04e9c75ecf12770d7902be901486c1728"
+    },
+    {
+      "path": "libpoe/poe/util/murmur2.hpp",
+      "gitBlob": "7e8f3cda46c1a13efcd9d65129d9503b3f26175b",
+      "sha256": "ac6648b8718ff07edf51796a3a851479b18ac61a1415fa89c2be47f455b67c77"
+    },
+    {
+      "path": "libpoe/poe/util/random_access_file.cpp",
+      "gitBlob": "6a9ca33a8068934836b4d35839b75500f00f489a",
+      "sha256": "fcac9e707d4eaee393b00f834c2c65dba8a853222649c9dde5366bea56adf58b"
+    },
+    {
+      "path": "libpoe/poe/util/random_access_file.hpp",
+      "gitBlob": "c19c52431f57f5a714270334c362f5392fd21dd4",
+      "sha256": "3c65cde7d9f1948bec11d7e67f91bf6f1e8b454a5082384b96b1e70816c535b5"
+    },
+    {
+      "path": "libpoe/poe/util/sha256.cpp",
+      "gitBlob": "785cc0517bd8245cccac2895781a6a07544afeb6",
+      "sha256": "782392098424e226850debf11bf4eeac15cabd3e02131c4e52fc444aeef19a1d"
+    },
+    {
+      "path": "libpoe/poe/util/sha256.hpp",
+      "gitBlob": "1b0b76fcc89b54ccada114357c5c8afd4d9a4230",
+      "sha256": "198eeedd7c381ea187bb25ea4ea795925e02681b71127ba976270d8501c8c4c6"
+    },
+    {
+      "path": "libpoe/poe/util/utf.cpp",
+      "gitBlob": "06ebb00cc773d62a9458f60e5fd0a96b07c9bbd0",
+      "sha256": "8057ea0a01cc3e094344cec19c139a9b706c8e32040f1a85acf0ed8fb7fd50fb"
+    },
+    {
+      "path": "libpoe/poe/util/utf.hpp",
+      "gitBlob": "f6177e1c3cccddfdf95eb50c6f29366bf74f354c",
+      "sha256": "ff5aafe07bcb1c14465f748cf441f475e0973b6cd0717479c356739a410afa3a"
+    },
+    {
+      "path": "log_lookup.h",
+      "gitBlob": "209f80c04b827955e670f80cc2dfab4746b98935",
+      "sha256": "b1f68f5ade3ba11290f365e92943c3fb37bf2f7207e56bf6040d68607ec53448"
+    },
+    {
+      "path": "lzna.cpp",
+      "gitBlob": "a6bb2344d226493d83618279e9f05127d987116e",
+      "sha256": "50cd7aa179e5d571814a5bc132d2344f2151bcaf3eea56714d391f88a25e61c9"
+    },
+    {
+      "path": "match_hasher.h",
+      "gitBlob": "bf074e9cec281492491ad77e6d7912aa4a627a92",
+      "sha256": "1366b8fecbf5052cd2ee63af64943d86068eac0c22a7b4ecfd6ccbc134d4c7c0"
+    },
+    {
+      "path": "murmur.cpp",
+      "gitBlob": "73d8c7eed828011c277a82722596735db38aaa3a",
+      "sha256": "6502b8af1f810d3cbe0bf3dce110193ae6e256a81b0707a2c785da283d4bf25a"
+    },
+    {
+      "path": "murmur.h",
+      "gitBlob": "cd3f5162316c805de89c030d025e9665f1e68fdc",
+      "sha256": "b7e59b47fb54f66fe4703720f9a6d35ad2dd2c9cb28af3b4a6eb3d9e3e650a0b"
+    },
+    {
+      "path": "path_rep.cpp",
+      "gitBlob": "5db392c6e4b1c98f5ee159a00fc3abf16fcedf2d",
+      "sha256": "93ffeb6f66b601fd0678998cb17941701076412e8d25b22b66c0c51d13c1054c"
+    },
+    {
+      "path": "path_rep.h",
+      "gitBlob": "cfb22f23c5f5509077f7450dd5591aa760decfae",
+      "sha256": "be3b9b98a49e68282bc9bc13ca44beae73946fcb95e25c1a84e43c0f894f6f44"
+    },
+    {
+      "path": "qsort.h",
+      "gitBlob": "bad2beaeadc788b310b9f307512b618c378bc327",
+      "sha256": "127e183e375958fac63eab91a4e5ddf3f0b5f73e83dd27c93ebeef586e47dcf4"
+    },
+    {
+      "path": "scripts/decompress.py",
+      "gitBlob": "6e1b86c99684737951846d6e2a5086c26c3bf6d0",
+      "sha256": "634f44022f5fb33a5eaf056fb3b3a36fc456f18e8b783fe09aa500f86d4c8e2f"
+    },
+    {
+      "path": "simde/.gitignore",
+      "gitBlob": "6f273adc640f467feb6d08b5e9e975741025ab05",
+      "sha256": "a078e44810fcbc6741ad6a89882edfb7206e3e1f0a75c76a06c3c8824421fc3c"
+    },
+    {
+      "path": "simde/amalgamate.py",
+      "gitBlob": "bc78d81b57f766abfe46a139bd484ae1c6913a26",
+      "sha256": "0c07279b45e9ac1557e275b9c346b0b56e37876f55d7769f9de41baef69d63e2"
+    },
+    {
+      "path": "simde/docker/Dockerfile",
+      "gitBlob": "e9200a4381fc24bac5eae12974a499e275aa8802",
+      "sha256": "3ca6637f3ee7dca19b8b0705ec4a625c0f02af1080f7b804971a8fdddff5de51"
+    },
+    {
+      "path": "simde/docker/README.md",
+      "gitBlob": "e7e543d51d2e87a4761f4011a7157d1f8bfd0511",
+      "sha256": "e4a6e5ea5d23ceeddf76103171b96287fc0275ebba6d93ae8e71e782dde964cf"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64+sve-clang-10.cross",
+      "gitBlob": "978810febed4688dcd3d19af90f1736f6675c529",
+      "sha256": "e0f2067469e858c12d4233e9462f01893381569d2d98f7384b9cf18036767505"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64+sve-clang-11.cross",
+      "gitBlob": "753c827900bbb1d25ec8aab6a7d353f04b81dec0",
+      "sha256": "c7fcb18896a86991e7b99293a275d8669ec205d5a4e01d0fb7a70be95d1654c1"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64+sve-gcc-10.cross",
+      "gitBlob": "650218750519290817631faa2a18668d833fecbf",
+      "sha256": "f14cde3205dfe5a775494a3392fca742996ae516f83a5d407c050ceb875bdfd1"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-clang-10.cross",
+      "gitBlob": "dbcab7f4ad3cc98e1184ea1783ecf01923ad29a3",
+      "sha256": "5483a5d756e5388300aed292b10fcd63328af80f6de2a77b0e71f636b9b9a0f6"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-clang-11.cross",
+      "gitBlob": "02ea9eee5270f5fb29cd31b845871b2c64ad954a",
+      "sha256": "0b226b7445faee533c5189b6173cbb333d738478ea330a925476afab3e009155"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-clang-6.cross",
+      "gitBlob": "bb5e915a2965ce5c710e69776dd84f466ab0c255",
+      "sha256": "3e38b378c7126bff7655f5e8dd398ce8153f4f27f399d6e76b6d58b7b606dcb6"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-clang-7.cross",
+      "gitBlob": "8dbbd478dc0afa13224459d5cb53c4630c8d5aba",
+      "sha256": "3d577319c16a601f2368d563b900e2697f046e2371cec4078718c8b135074371"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-clang-8.cross",
+      "gitBlob": "8cf1208d4280c5201d8f6da7a02c1daa6d2bc7db",
+      "sha256": "4302c2c089432aab12307f6c0d360bd68f36fa7a37bcf0acf028ff527cfb4d49"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-clang-9.cross",
+      "gitBlob": "f89a91ffbd2a015515d771c05eba814f2c366acb",
+      "sha256": "6a98390cc25450e05799c9dffa73f1fb6654e21efd0925f1f95e3f378755cffa"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-gcc-10.cross",
+      "gitBlob": "916fd3537dfeae0e4f208774c3b9f6b2bad4e6c5",
+      "sha256": "bba45471168999a950d9036d7db551748a7eb050b0c166d4835c24a77c19462b"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-gcc-11.cross",
+      "gitBlob": "1ce141f751c7f218f1a144b52f4d59265dff62c8",
+      "sha256": "c86ea05425e4a89646319b5544ae822f6e0428f3150c8b439bce06042c2d94d6"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-gcc-7.cross",
+      "gitBlob": "6641bfdaee267042cc0690a9d6875a04657a6bb0",
+      "sha256": "d84a4a7933f32c453cc7ec8c13575e5c903e8e10680b890a2c467ac358b45e31"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-gcc-8.cross",
+      "gitBlob": "a432304d5b8126d03aac4b9480fc07a411e87c9c",
+      "sha256": "883bfb0b5aa2d28f24abfae8efea7f8bf58810e60e950c2404c41e136e1b995b"
+    },
+    {
+      "path": "simde/docker/cross-files/aarch64-gcc-9.cross",
+      "gitBlob": "44e87a4409941c17ec90d180613536b853ac60be",
+      "sha256": "81f6f6dd92d073d60a37ae24c659e8e80e4597b1bb9ec664b6f7c5527361f51f"
+    },
+    {
+      "path": "simde/docker/cross-files/armv7-clang-11.cross",
+      "gitBlob": "6a2bd6baee8dd71b4992495adafde28e356e6629",
+      "sha256": "a42b8a9aedc5d2a0b56b580f8aa84124b8a6b640dcd7a702d2d6b22d344d6364"
+    },
+    {
+      "path": "simde/docker/cross-files/armv7-clang-6.cross",
+      "gitBlob": "f0642e75af2fb03e7dc1ce2a7ac7bab1ea65c23a",
+      "sha256": "b8083f8db4317efed9c4cc6f0ab953c79b89ec8475edb494946abc6f94f28041"
+    },
+    {
+      "path": "simde/docker/cross-files/armv7-gcc-10.cross",
+      "gitBlob": "d46026f3d5c179b6ba50bdc2d990a6289fd2f331",
+      "sha256": "7debbbc921920eb8ce1122c2e45a7d3afb9bc6a56a5134a667e50ea062760d83"
+    },
+    {
+      "path": "simde/docker/cross-files/armv7-gcc-8.cross",
+      "gitBlob": "5f649724430ba727052e778a6531088d4f02f8cf",
+      "sha256": "f24349b3f56da6576b9a7f293e58e8eff5533644d1610aefb2c03f7e7c6e006e"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8+mve-gcc-10.cross",
+      "gitBlob": "5c80e5027ecee32252d0586ed8a83bcecd3840a8",
+      "sha256": "f134dae2ea128a49d89d0b3a42de6291e15cf2f77fe3f075b1f993ff3cc134c5"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8-clang-10.cross",
+      "gitBlob": "6fe4e664d667945d1f9beab1912be668419fd6c8",
+      "sha256": "783b2321264fefe87ebea03b3693ec8f20afed2d8ec1cb80c01e4176a917e9f6"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8-clang-11.cross",
+      "gitBlob": "fc3e148851e8eb1c7c2ad6d0081bdc9d64d837bb",
+      "sha256": "fa5f39d6c90b2184944c0615f64629a6344d2c4611b0fe07d87a6bc50f6cb240"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8-clang-6.cross",
+      "gitBlob": "878e006ef6d703d7b02da9d55b7f5f51624fccbe",
+      "sha256": "dc2f232d63c0c9e819949466262313844c1b067535071eb54894c9b85a726641"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8-clang-8.cross",
+      "gitBlob": "1dc1eeed378247179dcbd342efcdf070002803f6",
+      "sha256": "74f8f2f7246ac7d15b03a6124b802cf6f07f97ea6ecfacc7b3b0c8348b18450c"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8-clang-9.cross",
+      "gitBlob": "7fa310a467e2e10531f550ebcada02c02fa0d704",
+      "sha256": "411f1f3e72707c4ea68e71eb3ecc43e7b993448931ea5ab698369eb4e2c9cb54"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8-gcc-10.cross",
+      "gitBlob": "e5b530b907de0df0f0b2ab5600522fc50dfdb14b",
+      "sha256": "2bc8953f433739033f68bda21d4152c86d740558dc453af93d940bbd4526807d"
+    },
+    {
+      "path": "simde/docker/cross-files/armv8-gcc-9.cross",
+      "gitBlob": "2576f067b30dc42906d859efddf2e6ca791c8f6a",
+      "sha256": "7568e0531d540d67746bfbdbc24e1979809c9ffd771815a2477f5e2bd0bc249d"
+    },
+    {
+      "path": "simde/docker/cross-files/clang-10.cross",
+      "gitBlob": "bc29a2da376a6acef59c073db0f2fe57e27be6b1",
+      "sha256": "a73e8de08eecbc04d056d4e5713af2dd1bb057ed9021be52223caaa1ceb48419"
+    },
+    {
+      "path": "simde/docker/cross-files/clang-11.cross",
+      "gitBlob": "d96f81f4ea1379a5776c7197f8085ba79057159a",
+      "sha256": "0ea522a219d3ec795e2ae9fbe1a97279b587cc68622ccca834219e92f3487c1e"
+    },
+    {
+      "path": "simde/docker/cross-files/clang-9.cross",
+      "gitBlob": "03a0fc358f04339fe73a3e1a5b937630e992274a",
+      "sha256": "5ddfdcf7624a8b6bc4308c34ade2726a81ee1bcb4c2633736c050c6c60092a5b"
+    },
+    {
+      "path": "simde/docker/cross-files/emscripten.cross",
+      "gitBlob": "bb49d63e83198ebfddea34620190d6162832283b",
+      "sha256": "31be8300d32b6b7306c2aba6e8d59ca518a7f524c2aa574cde96e0749ba0e4c0"
+    },
+    {
+      "path": "simde/docker/cross-files/gcc-10.cross",
+      "gitBlob": "935548849a5575ed877ab965d1829a374fc81e87",
+      "sha256": "f2d7fe4ec149bd6776d0b026a2ee095a82a2d0e51ba0eafb7e302286a6b991cd"
+    },
+    {
+      "path": "simde/docker/cross-files/gcc-11.cross",
+      "gitBlob": "e11f5dc9defef9c4205bf2f87489e401e855e1aa",
+      "sha256": "928e2ad1284385189dfba1456a9cfdd4bf4fcaae69c20eca0ad96f35bcc59a0a"
+    },
+    {
+      "path": "simde/docker/cross-files/gcc-8.cross",
+      "gitBlob": "775e98afd27719bb5252dd0837d149d0702412b9",
+      "sha256": "6a35c8d75896979e5da9e678ddd511c76dff6764b992cbd8f84821115a3a7ee3"
+    },
+    {
+      "path": "simde/docker/cross-files/gcc-9.cross",
+      "gitBlob": "767a55d04273b37028907b97199e43c599e873c0",
+      "sha256": "05bd3756ef4d0ea78ccaa79312b8805e04cbc2f2eb7b1db8fe8647f57307bed5"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-all-gcc-10.cross",
+      "gitBlob": "635a3400406420dc6febaa07da0108f5b86c944c",
+      "sha256": "c16ab1a13dd8af4656d4de0887dc1cf4f1072cf8131df9951f974a4792c54526"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-all-gcc-9.cross",
+      "gitBlob": "bab7e512951e4f668a8dae96367b79afd07df7c9",
+      "sha256": "1c6965e425e98483a8644167b49a79246112101d3637c40218a2cecda4b2a77d"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-clang-10.cross",
+      "gitBlob": "3ac8b2209088b873e1b86475e4d0b42bed44b182",
+      "sha256": "29c2c95e56e8c8cd88ef04eb4268018e8d2db92bb3682fd96477d8e140c49d14"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-clang-11.cross",
+      "gitBlob": "14d9dfb8338571fe9f4bf3617df04f7dda6fe145",
+      "sha256": "610cccc24aef585ea9d7a8a5ddd16e05da074e55fb1f6edbcdf61454b2d3879f"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-clang-12.cross",
+      "gitBlob": "843d5560b893de813fd973f97e2247cd83141aa9",
+      "sha256": "8733bb4c11cc5a43c04c6696d8a0906f87808c5693283bbc2cd04fdf551f8cb0"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-gcc-10.cross",
+      "gitBlob": "ae1ce434b8e336bf9bcb858918ba3335e52ce45b",
+      "sha256": "ebed3c47ab1881a5de5f07918484ef53647be35d0bc92ff5b65413e491084c84"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-gcc-11.cross",
+      "gitBlob": "067483c9d8c31ec6c281d8bae396b54bf7c376ce",
+      "sha256": "b0570dc21a7231a7daf2eaa5f6e7830dbbc94b289e7f86a5ec327f8e8aa954a6"
+    },
+    {
+      "path": "simde/docker/cross-files/i686-gcc-9.cross",
+      "gitBlob": "b9af3b746dd5b196b55f7ccbe94c7d5616371565",
+      "sha256": "fe03f58b3de29b4a7bf314df9dd71f763bbbf51a6221dd0a5617ff868eb3b3ed"
+    },
+    {
+      "path": "simde/docker/cross-files/icc.cross",
+      "gitBlob": "17eb003c904d1407671b58b5b26779dbeeb6b9c9",
+      "sha256": "5fb943bdfdddc8bf3864cd13aa0f19030c1536c34df7e24c710134d22654314f"
+    },
+    {
+      "path": "simde/docker/cross-files/intel-all-clang-10.cross",
+      "gitBlob": "6c2a32a02f639d85f40ee7827ffc2ec5c546c5b3",
+      "sha256": "05b9b09827d2fad88d41e82319b2dfa8aced0cad7dd27a61d1476e934f40d9c2"
+    },
+    {
+      "path": "simde/docker/cross-files/intel-all-clang-11.cross",
+      "gitBlob": "c71260bf6610e80aace079185987902d5ca72988",
+      "sha256": "197ae79f84cc82b5f612bedca2029bbd92e118e88d9bea853dde1001a5075617"
+    },
+    {
+      "path": "simde/docker/cross-files/intel-all-gcc-10.cross",
+      "gitBlob": "8f6fe36682c3e12d02bc08ac71ea127a34503e1e",
+      "sha256": "8e689cc316d5ec3925a6368a028bd7c370c1dcbb6da202020c889c96ba8f8967"
+    },
+    {
+      "path": "simde/docker/cross-files/intel-all-icc.cross",
+      "gitBlob": "2861214b4d24c14a252390cdfa00cc854afb9401",
+      "sha256": "26b289d89a3989d1f29fd0514fe221d3e9d2ed5ed1cc170004af0552af91271c"
+    },
+    {
+      "path": "simde/docker/cross-files/loongson-gcc-10.cross",
+      "gitBlob": "72c195f5719fca9385fd7b3ac3dfff0e7dc33a1c",
+      "sha256": "ef81ef273d055914abed96a652c5bf3157d1c8e9469702e29833ae4c0106479c"
+    },
+    {
+      "path": "simde/docker/cross-files/loongson-gcc.cross",
+      "gitBlob": "6616460c2e063a93376df8e9eb565ebda28800c0",
+      "sha256": "c94188aa82ad2dc83c5060a81ce0a75edc633571092a2fa2f042093689859e7c"
+    },
+    {
+      "path": "simde/docker/cross-files/mips64el+msa-gcc-10.cross",
+      "gitBlob": "bb344561e39845e0cb9d1488dd50f84d3e0aaffa",
+      "sha256": "515bb6a4a1bc9b452989c4e13f7c736af406777c7bc5f5c630a6ae3d0cd14897"
+    },
+    {
+      "path": "simde/docker/cross-files/mips64el-clang-11.cross",
+      "gitBlob": "5830134c14cea9b3f69d523036e67b4385a5af0a",
+      "sha256": "001690299d5a72ef0c9df1316585d84358e9504041febb2852fd9c304f9ade5a"
+    },
+    {
+      "path": "simde/docker/cross-files/mips64el-gcc-10.cross",
+      "gitBlob": "793cfd669f7e16232430afc0bd5c16bf7cb27568",
+      "sha256": "d14e4c3ce24d05eb7690b22cc808eebe2f1142881641eb8151bc5744f87f827d"
+    },
+    {
+      "path": "simde/docker/cross-files/power8-clang-9.cross",
+      "gitBlob": "6a13a7460a862a9fb4825677a532d19b43dee46b",
+      "sha256": "9cc455c603b0e39d188d4ad65c775435474c11bc66206b7ae8f40f8b8f8a67b2"
+    },
+    {
+      "path": "simde/docker/cross-files/power8-gcc-10.cross",
+      "gitBlob": "d864e2474e023351699fc1b8bfbd558b65edc5bf",
+      "sha256": "5905ab242ec8b2be3253ed3397e06b34670b18a209ed25964e088fc6bfe92a3e"
+    },
+    {
+      "path": "simde/docker/cross-files/power9-clang-10.cross",
+      "gitBlob": "801ac9fbfd7d4e6a6ea5668612df71fa05c7b7ce",
+      "sha256": "bdddeaa33b48d8e81124b66c03113d38f08f16da3d51821b47a3b42526498a79"
+    },
+    {
+      "path": "simde/docker/cross-files/power9-clang-11.cross",
+      "gitBlob": "4f9ab0a58348f6e47f5492c0bf1598b577967ccb",
+      "sha256": "2dca0cc2660d0c6d2e74a36d44be7ded74978576170cd3ddbe38420836fe7da3"
+    },
+    {
+      "path": "simde/docker/cross-files/power9-gcc-10.cross",
+      "gitBlob": "b23c4059eb97c289bee97a4d4e5731967364e798",
+      "sha256": "1fbb1a6f1acea28df469821d3e242839db416c43ba3a2fdd7f044d19a42e84d7"
+    },
+    {
+      "path": "simde/docker/cross-files/s390x-clang-11.cross",
+      "gitBlob": "b2a23d3d96663f1ab217260336fceb976c027137",
+      "sha256": "acf6d0fa174fc409be53c7bf22be49fa601081febbeede563993231a7a802441"
+    },
+    {
+      "path": "simde/docker/cross-files/s390x-gcc-10.cross",
+      "gitBlob": "6dc4a3061d54995a12590751d79e0fb53c34c08b",
+      "sha256": "66c2900e01d49d0eb0095e119b207ca74dce7f43f517e3c227ff61ab4a3acd50"
+    },
+    {
+      "path": "simde/docker/cross-files/s390x-gcc-11.cross",
+      "gitBlob": "042bbbefb9774893f54d7fa98cebbf35c29f51c9",
+      "sha256": "60f2148d151840f8b1928c77f6a71150723625cd3ba0f6dfb7c4c40cc8f61e82"
+    },
+    {
+      "path": "simde/docker/cross-files/s390x-gcc-8.cross",
+      "gitBlob": "13a8714cda70ab4af6f93714a59c64350baa668a",
+      "sha256": "c75037abb8562ccf950b8f383a87a7d3d1fa3878ef84a968bd2e770cf320bf20"
+    },
+    {
+      "path": "simde/docker/cross-files/s390x-gcc-9.cross",
+      "gitBlob": "0ac034bf3d1100cdd51a8898ba9f2f6f3f096f8f",
+      "sha256": "b4855b6dccb5f8d2c70bc4a8a8946c40c738f2e0439d226ccc19fa54021b747d"
+    },
+    {
+      "path": "simde/docker/cross-files/sleef-gcc-10.cross",
+      "gitBlob": "c13edec473088278c2870c28b27985ed172d8613",
+      "sha256": "87b2924b01929c1f26af81be48cebccbc4a62b28c75ba56535224282daadb6f5"
+    },
+    {
+      "path": "simde/docker/simde-dev.sh",
+      "gitBlob": "6b0bbf587d17abd44e5f7b4582749be2a34cbab1",
+      "sha256": "0bdfa0c23dd27aa325863cb1f5fcd1ba3bfc8a1c655bca7a77d9486bdd6702f0"
+    },
+    {
+      "path": "simde/meson.build",
+      "gitBlob": "709fdbf5adb309478086a786e8dd54a160fa4499",
+      "sha256": "ac4509e85d86a0aebf4da1015b710cf4fb66183e4c3245499746fcae8f4f649e"
+    },
+    {
+      "path": "simde/meson_options.txt",
+      "gitBlob": "091ddbe17c928bc74e672e50a5f0fd4b7d4b65e2",
+      "sha256": "dab27c89dd2c74acd98bd1d6089312cfe47f280986bc20dc818c5907d871783a"
+    },
+    {
+      "path": "simde/netlify.toml",
+      "gitBlob": "230c437e08887a15c3a1b6b7ec55ba6e9a7d4322",
+      "sha256": "2b6109591da4669133ad242ba6a8c9d998e116a46270a141211dddb9c6739e79"
+    },
+    {
+      "path": "simde/simde/check.h",
+      "gitBlob": "8fd913eb8453a1c015d5baee8c01bde1150da306",
+      "sha256": "f4507972e86c6c02a6e5f33b97e76c7315dcb0d9ec4d7db958f6ca932814cc06"
+    },
+    {
+      "path": "simde/simde/debug-trap.h",
+      "gitBlob": "11da805d5554e7f28e90d4152b309d94cf8df60a",
+      "sha256": "1bb403589f89168ca1ef582d3f8715c7eb37db30e762e1342c45a1950f197953"
+    },
+    {
+      "path": "simde/simde/hedley.h",
+      "gitBlob": "41ac302216069ade076efb542d3bbcd95ec15887",
+      "sha256": "e1f06b9eb815d2911ed96fc3da121b11c3edc4546d745cc66d1576e7da94e916"
+    },
+    {
+      "path": "simde/simde/mips/msa.h",
+      "gitBlob": "3025ca4d7457a27f6b1024bcbfec4dd92e14a54b",
+      "sha256": "f7ead7d5845b3b48a4ef1766374d6f8b441788e44f4696ed50e2d32bcff5b0bb"
+    },
+    {
+      "path": "simde/simde/mips/msa/add_a.h",
+      "gitBlob": "3ae8e0339ca322f8ab30b9d9c4f82650fc70719d",
+      "sha256": "32d2202dad5327af5e0940fef5c9431e5dac9e1d6ad5296ac0e47018be184e18"
+    },
+    {
+      "path": "simde/simde/mips/msa/adds.h",
+      "gitBlob": "e610d482aff23294a204ff0d225cf363d7451f09",
+      "sha256": "fd250bd790ef468529c0ac70f80ba5f3556ce4a9aea26e68e42f000d17c88db9"
+    },
+    {
+      "path": "simde/simde/mips/msa/adds_a.h",
+      "gitBlob": "f9a974a46423d16f6f29fbab7edf5bffbec50a0a",
+      "sha256": "d319b0bc27dd4ad38af3ced6ab0e8b9d4ba586926c062152e964f7fd2abc6d93"
+    },
+    {
+      "path": "simde/simde/mips/msa/addv.h",
+      "gitBlob": "385b0432b454d4610e94c883d4e7ae35687eac82",
+      "sha256": "eae816e56e08dfb0ab550ce78355f5e7153f19269fa9b046b2cc959fb401b181"
+    },
+    {
+      "path": "simde/simde/mips/msa/addvi.h",
+      "gitBlob": "6147c89d47aaa654258b436393b29744ed11b5c4",
+      "sha256": "a00b443e7f06b0a4a59e66ad3feb7fc76ec052f4548a8fa9302a4c57aa25f015"
+    },
+    {
+      "path": "simde/simde/mips/msa/and.h",
+      "gitBlob": "2a08a17b583f48cc6164269e27e9ab721ad513aa",
+      "sha256": "9b5c330b4038966d23273d16bc7f784ed6ce47a125201f54cb54ae90a9b54ce8"
+    },
+    {
+      "path": "simde/simde/mips/msa/andi.h",
+      "gitBlob": "04ce244edbe46dedf555bf22c408ea4ed65fb537",
+      "sha256": "ecb83dbca2f037772a78e33416494b205db01d09970009a6ee47bca3b628c959"
+    },
+    {
+      "path": "simde/simde/mips/msa/ld.h",
+      "gitBlob": "9f17dbfb88dbf65c95825c21e9b2f00dcef5a729",
+      "sha256": "5424e9d4371d8556f88c5c8fdad423b8cab5f6368a1c76694b67a1725d0e7dee"
+    },
+    {
+      "path": "simde/simde/mips/msa/madd.h",
+      "gitBlob": "5037577a44a8ff577140b3b5f071f9097978b8a1",
+      "sha256": "1466044846411da793b1c768355c74a9421a569fb0d00f0781f0b0505b12ef0b"
+    },
+    {
+      "path": "simde/simde/mips/msa/st.h",
+      "gitBlob": "2c5b288331301bdfbcf4d0dec0afc722338f43a5",
+      "sha256": "2a63ba511d3c2d083fe563a73158aade9ab0a62ba1aaf067840d647e8a3932f2"
+    },
+    {
+      "path": "simde/simde/mips/msa/subv.h",
+      "gitBlob": "4d7416be3d2890a01a45784b0aab3b2ff998dfc1",
+      "sha256": "e3f56a4e4af7c06a92833eca3b253b5771ba965a63e0d71b72d78a922412b387"
+    },
+    {
+      "path": "simde/simde/mips/msa/types.h",
+      "gitBlob": "b10880c65b1e612ace39c5f2f2137b9228ecb20a",
+      "sha256": "6a9770b676e1505384192fc50d08de7c2faa2c3596a39bb515485514e6a932df"
+    },
+    {
+      "path": "simde/simde/simde-align.h",
+      "gitBlob": "0c8a809eef208239339e91b953653a1aa283b0b8",
+      "sha256": "5ee83f398564dfcc690464640ad31ad4cb87a0116de0d78e6acff57ddf5a72ea"
+    },
+    {
+      "path": "simde/simde/simde-arch.h",
+      "gitBlob": "2d09ff772469030f8a58fe1e3a2dd9b8fada6a6d",
+      "sha256": "7a1b8c783b16470686bd46474a1ab993b69ee7391facbf7794562ccfe1fa5536"
+    },
+    {
+      "path": "simde/simde/simde-common.h",
+      "gitBlob": "9c333e99867e0a51be8d097a04e8172934e8496a",
+      "sha256": "b74ffa4ab790ee7a62eed210cf90124e1d62d41da84421324552360dac1e6d65"
+    },
+    {
+      "path": "simde/simde/simde-complex.h",
+      "gitBlob": "ce840e228ce17df2cdad6fb95c93bec16aa7af13",
+      "sha256": "56c6a3fa895c1faed5f4182461821adc43b23e66ef23ae96f1675bba8b46f4cc"
+    },
+    {
+      "path": "simde/simde/simde-constify.h",
+      "gitBlob": "94a9d38976cccb1b6b9597cfbeb89b5ca822666f",
+      "sha256": "08e029bce27502966e7ba0a0886e17aea3ee997f9ec25f962529364d7c7d711d"
+    },
+    {
+      "path": "simde/simde/simde-detect-clang.h",
+      "gitBlob": "b281074598ff4d46356f78bc7b70c6f6af7039b6",
+      "sha256": "7687eb7783e7785d95a73bebe9e5630027d1adbed4fec5860d123bc9b8856e32"
+    },
+    {
+      "path": "simde/simde/simde-diagnostic.h",
+      "gitBlob": "ff18172c6294b62f1c62ede19587e595d92fce8e",
+      "sha256": "96f3d238299a9e1e68050f54557e8bc3a6942422dcd993a5143e5285470cbd82"
+    },
+    {
+      "path": "simde/simde/simde-f16.h",
+      "gitBlob": "be5ebeaccd619ffef682d1b03c69cc957f85028e",
+      "sha256": "b31dd899594eaf17e5290d71d2a032f88b669b2e3aaf5856032bd89179de9ccd"
+    },
+    {
+      "path": "simde/simde/simde-features.h",
+      "gitBlob": "b34c52d8dec8937297c60ec74f60318b62c85c1d",
+      "sha256": "a3eac717095fc39754c7529b06255679d02dda7f5d6d83303f0429353ca5858d"
+    },
+    {
+      "path": "simde/simde/simde-math.h",
+      "gitBlob": "7e15a1c0437e55cd8edf23374a31a2f67dfb1b60",
+      "sha256": "972f0a0c919f477ab79cac0be0425d7fd2ff2ec4d17af90a2a6fbb6eb37e0742"
+    },
+    {
+      "path": "simde/simde/wasm/relaxed-simd.h",
+      "gitBlob": "3bfcc902aba4b6a438d52608686936209d8417c2",
+      "sha256": "f3474e334f0de7641c178257797ac2e2522aabbadbbc591ac4463c3b72b74a31"
+    },
+    {
+      "path": "simde/simde/wasm/simd128.h",
+      "gitBlob": "0433fc07188f2c0a3cb0681e61b55fd6c5d3925c",
+      "sha256": "762ab3a597672ccc012d77d5ddd3dd7a127432e6c03c659c0d9ea0e9a740745f"
+    },
+    {
+      "path": "simde/simde/x86/avx.h",
+      "gitBlob": "a10974c92d102f3046a4ed290fbb8ffe1afa527c",
+      "sha256": "bdaf493fbe4d1a6e95f2bf14533fa99af5e808d77fe62997333186c76c4e6ebb"
+    },
+    {
+      "path": "simde/simde/x86/avx2.h",
+      "gitBlob": "1247b5193437fecd8d223244984c95835097ba46",
+      "sha256": "f088fe556b7671e23bc832c46689f93ca2ba37f4a2c3cde7fa3a65a439609ee7"
+    },
+    {
+      "path": "simde/simde/x86/avx512.h",
+      "gitBlob": "1215e8e4e46610813ab3243dff54b7bd08849240",
+      "sha256": "fd68967e6961ed6a70d49ecbc411fad3b106c0d0829d16ca67e8c548ad89470a"
+    },
+    {
+      "path": "simde/simde/x86/avx512/2intersect.h",
+      "gitBlob": "66884f1dd1b6e177a05017d75ea3476ea0547f4b",
+      "sha256": "cc3f7f20666da96489a954491dc175fd3db56d92e903cf80a3b02a6bec57035a"
+    },
+    {
+      "path": "simde/simde/x86/avx512/4dpwssd.h",
+      "gitBlob": "2139099f337602dd1f25e77c19dd8b1c20ee5bc2",
+      "sha256": "817ab2514b1f201dc24d13479d05b5295bd910e8028276554ae46108ed8abc10"
+    },
+    {
+      "path": "simde/simde/x86/avx512/4dpwssds.h",
+      "gitBlob": "ef8cf9780b5901cee45ad5f39074c62cbc329308",
+      "sha256": "1b3f472e726a37a760ee9fc15b4eb50f04e37c8db071a97ff0874fe1c6a27894"
+    },
+    {
+      "path": "simde/simde/x86/avx512/abs.h",
+      "gitBlob": "5c0871b753251b4ffff54d0e16560a6ab89a879e",
+      "sha256": "5e4a04d7bb958d493d83d721980866bb9623894a762e29320b34bd0138214200"
+    },
+    {
+      "path": "simde/simde/x86/avx512/add.h",
+      "gitBlob": "2c4c98e6c5af04973f5bd493f9c00546e0a8a505",
+      "sha256": "d3257e2a5ca47bafca96fae9a4179a2f11b764d687f70ba89801f4414568be03"
+    },
+    {
+      "path": "simde/simde/x86/avx512/adds.h",
+      "gitBlob": "64abffaab9862709a17a341d16461fd61ae9289a",
+      "sha256": "00ebbeaf64968d3dfeaf90486451dd827e552fd03b9bf3dd529c6743e8963ce3"
+    },
+    {
+      "path": "simde/simde/x86/avx512/and.h",
+      "gitBlob": "fd7118f86af4825665207a021c2c05ad9cad4e0a",
+      "sha256": "39d4d2821c85e9d6a5aff88146afbe6f603f1c4a95c4254fa4a0172bec9324f0"
+    },
+    {
+      "path": "simde/simde/x86/avx512/andnot.h",
+      "gitBlob": "ddc3dcba868e57c4dca7831a6ddfbbee9484e26a",
+      "sha256": "fe6b7ed5bc5ea3eac4f385b3e39ea0f754dbdf275eef4ce4120ba2d5948ea83e"
+    },
+    {
+      "path": "simde/simde/x86/avx512/avg.h",
+      "gitBlob": "2ec344128366fad0987e3328bba681f5de22d5e5",
+      "sha256": "c66d95cad50751abc4d675e6b77162a5942b1bc3e075cf7bc64d595857daf13d"
+    },
+    {
+      "path": "simde/simde/x86/avx512/bitshuffle.h",
+      "gitBlob": "05f4b5c8ecb8d9ccfac89d575f91000e9e9c1a13",
+      "sha256": "e464e3ed5ba771275176e03b67451123b954745edb05e606417e0f4b4b0d742d"
+    },
+    {
+      "path": "simde/simde/x86/avx512/blend.h",
+      "gitBlob": "e34dd20b175f8731e10a3317cd5d9066a2947b88",
+      "sha256": "104e9c23eda5cc2bef27ebb3672753a7626ac110cdd1192b16b2cb163a49c3a4"
+    },
+    {
+      "path": "simde/simde/x86/avx512/broadcast.h",
+      "gitBlob": "33b41abd1e28e140b75ab0aae230e0ff24be6c62",
+      "sha256": "08b00540cbc361b6ee92f93462c1777247e9f3f34e6fe29024cb27917e8f28d9"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cast.h",
+      "gitBlob": "5c4cafa5f329a4fb7d30e0bbdc72098aa74e43e2",
+      "sha256": "98d1fefc5cc25253969146d608fdd5215c4867831f70aabb33da277183814f9e"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cmp.h",
+      "gitBlob": "313d8bcb2c6bda8dcd5adda5c2bcc7e07e72d233",
+      "sha256": "9698f7a5f92badd8709b68752e28a1844161d23d4d68683fb1d1bf5b3e6ffd2c"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cmpeq.h",
+      "gitBlob": "148c9318464410de9ea8020ead2008f7e85112c7",
+      "sha256": "6646990656f367377f243880e59962b222f0f800baf8007c1c440e8cad907597"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cmpge.h",
+      "gitBlob": "a94a0c4107b43c55cf37faf03ca4209f475383e4",
+      "sha256": "4a1cd1770bf4e90fec179a819e4e1f4ad3afa71b4d944f2c9321f09d68e12bc2"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cmpgt.h",
+      "gitBlob": "2894df9bb825bbde817ecf96445f233fd1d41991",
+      "sha256": "4153878b1be388c00c2a071d3943028ceb80739bc9ce26f218bab7e6bbdc1f70"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cmple.h",
+      "gitBlob": "c83227f4824cc3f0b0ba11c776bdb819119273ad",
+      "sha256": "88a158f6f76814704b383ed307e6a6035d9f5a0ce9b00a8a7bcc1eed91a5b7d7"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cmplt.h",
+      "gitBlob": "550e9015e6bd6f024aaadd2d60cbfa163e4ad5ae",
+      "sha256": "1b6b5bd23fa26da4cf1ea0ae4d070991dcc5a997d36860f9e546617cac178ee7"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cmpneq.h",
+      "gitBlob": "6583155ddc73a5ed4378172c7f854cf99a56a0b3",
+      "sha256": "d54866dcfcd84cc8ebb5358383dd2c9b5841a0937097ad83a6316025d6c14f95"
+    },
+    {
+      "path": "simde/simde/x86/avx512/compress.h",
+      "gitBlob": "1eb6fae45e5b542a08c2730be528a9661e41262e",
+      "sha256": "d6302c4d942aa7441604227840f12680aacec9d94855b0fe362ab403b648e0a7"
+    },
+    {
+      "path": "simde/simde/x86/avx512/conflict.h",
+      "gitBlob": "239aef9b9b35a53ddaf09bda9cd19f694d40637e",
+      "sha256": "d639fda166eca6cef9512d8fac63f5e9a97e7ef7e4c5c2aa5ba2007288e3599c"
+    },
+    {
+      "path": "simde/simde/x86/avx512/copysign.h",
+      "gitBlob": "eba37e9f2436f6f4aeb94d8359d1fc15d09a7d23",
+      "sha256": "3c91ea4558c560094fd91684f4d7401c3a67c57c6754d5ca64728df62df6aa43"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cvt.h",
+      "gitBlob": "6abf8e897d900e9492edf738bf6ef49199b432c2",
+      "sha256": "faae8a8ae391843e66a4c8c768d8f0c1c3eccdd354f876b4cfb8c54d192d6cac"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cvts.h",
+      "gitBlob": "c35c2f9e48899c61ed6bd7e608860b84a7898a02",
+      "sha256": "35e434537ccdbe38a117dc6b824cc05f49f32c76184e668ffd599cbe181720a8"
+    },
+    {
+      "path": "simde/simde/x86/avx512/cvtt.h",
+      "gitBlob": "044507ce444822a1ec6d5327369e47ffc717af8f",
+      "sha256": "b851b3ade4b413ad2cdc7f0caef46ff9c8d765a3a7a3e953971f8296c8be93c1"
+    },
+    {
+      "path": "simde/simde/x86/avx512/dbsad.h",
+      "gitBlob": "c9a8e660e3fe69e9445f34fe913d31f2994eaedc",
+      "sha256": "206456e4e6cc85937af18baab3009243356f95dc6d4cef3614aea01fd6546309"
+    },
+    {
+      "path": "simde/simde/x86/avx512/div.h",
+      "gitBlob": "5e6349a2d396b3417e396fe98620d3273337f6d9",
+      "sha256": "8ec0315ae3bfb216cdb9fef78ffbe5989659c4ccf009e6414320a2f2189377cf"
+    },
+    {
+      "path": "simde/simde/x86/avx512/dpbf16.h",
+      "gitBlob": "56f2c68f15d54cd29245b2818b508bb84023add8",
+      "sha256": "b375f5341d6e87ce0e27b9ce6456a3aa753b08c7d0d0a29c1a948162f6e2cc3c"
+    },
+    {
+      "path": "simde/simde/x86/avx512/dpbusd.h",
+      "gitBlob": "c45f3ca30c863be123038d99aad1afb6a03e7e38",
+      "sha256": "7884f8ff4f365595fd349d5a92e7b52501c786f9ca6e2316cd688b25f08a0017"
+    },
+    {
+      "path": "simde/simde/x86/avx512/dpbusds.h",
+      "gitBlob": "0168fed2a9848640166b3ad715e100bae2c8423b",
+      "sha256": "6c0dfc205ffcf37fa44f41f4bd6c5ab3d268a4d33bca7193832e05c38b69b44f"
+    },
+    {
+      "path": "simde/simde/x86/avx512/dpwssd.h",
+      "gitBlob": "33b0ce55fee14cc2f3242061c971e5b9b369d290",
+      "sha256": "308fac307f456b1bfaaeb23f6595be5c5619b7f03f8a8d7e7857406d694c7ad1"
+    },
+    {
+      "path": "simde/simde/x86/avx512/dpwssds.h",
+      "gitBlob": "ea720917fa8b380a2a1d619adb5292bab27bb6b8",
+      "sha256": "2784c3beaf4def1df9fd3803163c013be7d3ff7696019890e3fdc8f7d67cc154"
+    },
+    {
+      "path": "simde/simde/x86/avx512/expand.h",
+      "gitBlob": "4afba87f3bee32e0589b18a2ee4c5bf3de75fe59",
+      "sha256": "6bae5f3f183a48085247b6130b748a567ab9835cfc6e0ff5f453eec21a2db529"
+    },
+    {
+      "path": "simde/simde/x86/avx512/extract.h",
+      "gitBlob": "2261513ea5a7ed89c0c869ad8e306005488e290f",
+      "sha256": "36136fa05f87ac229b3413c7fa4e43a801fa3b942834c132b09f31a2a0869ffb"
+    },
+    {
+      "path": "simde/simde/x86/avx512/fixupimm.h",
+      "gitBlob": "2ea234bd98e52c5678fe91dba3847c7a4f4f5ada",
+      "sha256": "cbcb417413838dc621a8af113f2aefde0bebfda0aba7cf29c8d2e7f6392fd1c7"
+    },
+    {
+      "path": "simde/simde/x86/avx512/fixupimm_round.h",
+      "gitBlob": "636b82a84a403a7a9cb4b9fb98ec940d990e4f8a",
+      "sha256": "ca4b0318ed6587413f9167a65dbacbf7e0ad19f25dd413c2622b8507a94ff6b5"
+    },
+    {
+      "path": "simde/simde/x86/avx512/flushsubnormal.h",
+      "gitBlob": "6830e7c6913a3afdff5b0aa8881109ead321dba9",
+      "sha256": "a15498373eb648f52842df69c0aee6a8f84214cc180950d1b45b8d9936a8dbc6"
+    },
+    {
+      "path": "simde/simde/x86/avx512/fmadd.h",
+      "gitBlob": "0a89b4cdd7200e85b52362d1554f18bff22adab9",
+      "sha256": "4206967251e2e390a1995036fc68ca74a2707c881f687a7fdffd0585b7974503"
+    },
+    {
+      "path": "simde/simde/x86/avx512/fmsub.h",
+      "gitBlob": "626294cb3885ebbdb36c13173e17efe585accd2f",
+      "sha256": "765d09d1d61359d582d5e01be44614f1b4b80c028df9695a2eb2e662798dc316"
+    },
+    {
+      "path": "simde/simde/x86/avx512/fnmadd.h",
+      "gitBlob": "6779dbd58257809d0e9ff6649402a9b8da6b69e8",
+      "sha256": "a0914b030e556d93b8e9731a5033553d8a001860729f712264fdfb44f09dc1e3"
+    },
+    {
+      "path": "simde/simde/x86/avx512/fnmsub.h",
+      "gitBlob": "8d969de4948942c50e1bc1bb39a9822d7a5b9ad5",
+      "sha256": "d42b28abc9be47a64e3a45f075ff5979a2fe880c3b5ab2692a8ad33e408e8af5"
+    },
+    {
+      "path": "simde/simde/x86/avx512/insert.h",
+      "gitBlob": "5a9da038a8bc82e022ca5086ff55578abc9202d3",
+      "sha256": "c529d5981a2328600db8e8691e7c5677216d8731d90f6a3a544d66d1da53e6fe"
+    },
+    {
+      "path": "simde/simde/x86/avx512/kshift.h",
+      "gitBlob": "4dfe855d13bbff9b37499af7ea358e841b4e5e7c",
+      "sha256": "b14df961abb2a98615a6542761d87f9f48d7324718fac36458afce0ff5641f33"
+    },
+    {
+      "path": "simde/simde/x86/avx512/load.h",
+      "gitBlob": "03d7327c74be7d40502dc56ef9f285e0840c6c87",
+      "sha256": "6149b534d75d44cdb3c34fe01e85c24b54c717cabde0a1b17709cd5943254db4"
+    },
+    {
+      "path": "simde/simde/x86/avx512/loadu.h",
+      "gitBlob": "06f3bd83bfbd594969f575d6cc485dc9056b382c",
+      "sha256": "8ba3c42a60cedd7f1877ea2d0f641a42a4b1a2e5208ad3b903db689516f6b4ec"
+    },
+    {
+      "path": "simde/simde/x86/avx512/lzcnt.h",
+      "gitBlob": "41a0eecbd78fc0540b594c50bf3c596e0ec1653d",
+      "sha256": "02fc9a483680456a9265322b865b8a11d0ff7a7e3cf2b347dcd5db8d20305102"
+    },
+    {
+      "path": "simde/simde/x86/avx512/madd.h",
+      "gitBlob": "153bf067dd173afcec3842ebc39fd27d2f066187",
+      "sha256": "2bb8aad407e4dc86eae3c1cb09b6717d221ccdbad304e424f9053908203d22db"
+    },
+    {
+      "path": "simde/simde/x86/avx512/maddubs.h",
+      "gitBlob": "4b3d73917aa0aee7127603c5df5d1e10b3e3e689",
+      "sha256": "51562229192d8b81af2e14d4c0301645c53fed1a94a4faaa3b612849507520f5"
+    },
+    {
+      "path": "simde/simde/x86/avx512/max.h",
+      "gitBlob": "8bec526ad7aad50665d5aa3be7809e8e45b8dfc4",
+      "sha256": "90b9d5194d591333adf979d574769d3e7679f22ffb295eaaf35223896c51abcf"
+    },
+    {
+      "path": "simde/simde/x86/avx512/min.h",
+      "gitBlob": "03ee638b4059774e2c660b3643d672b1fc1cd983",
+      "sha256": "ff37c4b4dbba2ecc326a857a5abe0546288d0452beaa042766e9b8103f5fcb40"
+    },
+    {
+      "path": "simde/simde/x86/avx512/mov.h",
+      "gitBlob": "25d5e49b97686d38d4e5715a0e6007330cdf2c15",
+      "sha256": "bb5adc1bf05a67c725c8ea88347c601421b36f14a381ad04eac5b9f42595529c"
+    },
+    {
+      "path": "simde/simde/x86/avx512/mov_mask.h",
+      "gitBlob": "1d0b1209a1902c861e1092527e0c1aa779c9fc38",
+      "sha256": "65e494f74f2a03d601e0c1d16663bfe5c393388affefcf0acb651eb2873ed095"
+    },
+    {
+      "path": "simde/simde/x86/avx512/movm.h",
+      "gitBlob": "452e127abdc9809a9f1db06d46bd3d4e8ea539a7",
+      "sha256": "45f5261163712edb8aacd059cf18d6951bda552474bd373cfca5ff701f9ed620"
+    },
+    {
+      "path": "simde/simde/x86/avx512/mul.h",
+      "gitBlob": "2ca7def73b040bdf610502c8b01c34944e2f4c34",
+      "sha256": "f37ef50a5ba6bd2c2f7da279eee499927843ab5cf10610155ce00272d1c85408"
+    },
+    {
+      "path": "simde/simde/x86/avx512/mulhi.h",
+      "gitBlob": "19cf81ae0c3659d39b8df0b5c7f82e2293cab0fe",
+      "sha256": "f8c795082977366bfdd6aca7f5dd4c27bf9bdc1cead49b77887080b7cb666789"
+    },
+    {
+      "path": "simde/simde/x86/avx512/mulhrs.h",
+      "gitBlob": "8a3b169c9f1be8e48d0381270e031e54ad10d38e",
+      "sha256": "2d4c54ae59dfaa109a2355f4ee6f79702c836c5c4b10cb73a3c970dacf6fd65b"
+    },
+    {
+      "path": "simde/simde/x86/avx512/mullo.h",
+      "gitBlob": "f0cae05953585178d13b1a05c8e710b4db740090",
+      "sha256": "288737a70c231a40eb739ae4e6815aee6ee0738b392720d4bdbe8c4602de0035"
+    },
+    {
+      "path": "simde/simde/x86/avx512/multishift.h",
+      "gitBlob": "e6a6c0979172b92bc400f5c7b317594bd2acbd4b",
+      "sha256": "a3ff1cb86a75b82c2ff3750a58c1b7c0943d2ed560fd05127f9a9c31eab9cb36"
+    },
+    {
+      "path": "simde/simde/x86/avx512/negate.h",
+      "gitBlob": "cee4ee6b2300b9fd791fe8617fbaddcf05c86202",
+      "sha256": "4d620464d030b547ec3a43795657e60220d37cc491be6eb6f0f94745be66a6c2"
+    },
+    {
+      "path": "simde/simde/x86/avx512/or.h",
+      "gitBlob": "b8516a42a6a48a7989121396016444f72eacb13e",
+      "sha256": "c98880b1857cfe18f8f1f670a0afafa50172003d50ab2ef92677c913cb5816b8"
+    },
+    {
+      "path": "simde/simde/x86/avx512/packs.h",
+      "gitBlob": "55a39c66141ac1610e27ce5825385010230f182a",
+      "sha256": "182421d52a0f754f1e7caa1768a63261ee3747edee90d95469d201c7aec203b6"
+    },
+    {
+      "path": "simde/simde/x86/avx512/packus.h",
+      "gitBlob": "3da3b83ec8a5157bb913aff1064d41873d20694a",
+      "sha256": "4c11597ff6c06aba93c3e9a8f63cc498da0d70f846e10389f0b50d123443e5dc"
+    },
+    {
+      "path": "simde/simde/x86/avx512/permutex2var.h",
+      "gitBlob": "b6cfc80dddd8f527eeeebd5a3cf081bd0d381379",
+      "sha256": "97817bc9ef805db2f16ed5d91e316cea20c464ef891f58ab2f299f7bfce19bc8"
+    },
+    {
+      "path": "simde/simde/x86/avx512/permutexvar.h",
+      "gitBlob": "6172372366fbfebd76b3b618292d00a40417d519",
+      "sha256": "e3fcd8184f2147fa8bc93521ffcfe76a6236c880ea265c99ec57342c63d2828a"
+    },
+    {
+      "path": "simde/simde/x86/avx512/popcnt.h",
+      "gitBlob": "b3c81253ef7ea83454a1a569411f5545f61b2ee6",
+      "sha256": "1c422920b82111610e5a9700f3c8985b88e0584c5ca6c71d2a9edacf008c13ec"
+    },
+    {
+      "path": "simde/simde/x86/avx512/range.h",
+      "gitBlob": "5361aa3676f5170e4faa7fcfd40e91776ba1f5d3",
+      "sha256": "e5a520bb6cbd2ce3480f7734e6304e7334d008ac1e6fa512525edf326ab9cced"
+    },
+    {
+      "path": "simde/simde/x86/avx512/range_round.h",
+      "gitBlob": "6f4a7b6b86e68413b62fcd1845c84a8696d027a8",
+      "sha256": "de8646a23a2d7b6d38d46a25bc3aac5a282aa79dcc0f0871283e94163fb95ed2"
+    },
+    {
+      "path": "simde/simde/x86/avx512/rol.h",
+      "gitBlob": "835bf6bbbe74a099384f842a93bce7d44fa66b9d",
+      "sha256": "39470524d09ba69b2f2a0beb6e916574525a910c172e8ef7bfd66284caab46a6"
+    },
+    {
+      "path": "simde/simde/x86/avx512/rolv.h",
+      "gitBlob": "a14442ff918cedb79ede0e6431c67206a7d1ae33",
+      "sha256": "705a2a4e45f565d391969c9d6f6482860cd962a187e3e69e90552401e92351e3"
+    },
+    {
+      "path": "simde/simde/x86/avx512/ror.h",
+      "gitBlob": "464f71f0f787b2f1c70605c7c20c659ecf0d8af7",
+      "sha256": "ca293cad43f1025ca41f701c6b04f3c19791a7f3acaace51fd476ef8e6912818"
+    },
+    {
+      "path": "simde/simde/x86/avx512/rorv.h",
+      "gitBlob": "ae87cec849a64f59d917a098aa6690735df80c15",
+      "sha256": "5e4dc5ea42f29afb56162e51b00910257f52b572e14d716c346f60be505f8370"
+    },
+    {
+      "path": "simde/simde/x86/avx512/round.h",
+      "gitBlob": "954e348c1a725d02cf0f17276b5e9f13a89b0346",
+      "sha256": "df7f0e7587f782b58f2040f24d3afc11fc73636a3c252ee5622e4826d9d2c4c6"
+    },
+    {
+      "path": "simde/simde/x86/avx512/roundscale.h",
+      "gitBlob": "b44923c243a79e62fd47c4ee3fe9c36c2d344ca9",
+      "sha256": "38004067d68f3eb30d92acd040ced9841acb590858e064a2ed0775983f1c6044"
+    },
+    {
+      "path": "simde/simde/x86/avx512/roundscale_round.h",
+      "gitBlob": "debc1133051c2e44a28b9e412477f540aff0222b",
+      "sha256": "aacaf12d990ecf41e1dba744ac7d31a498babc27e69d3fcc3ba1d777a5278274"
+    },
+    {
+      "path": "simde/simde/x86/avx512/sad.h",
+      "gitBlob": "60623e6b6a3c6eac2b1a42e8de708c88950e890a",
+      "sha256": "c1fdb5b7be12d267e59d7950162acbb47ef087a24109c416bd6380a91fe1bc4e"
+    },
+    {
+      "path": "simde/simde/x86/avx512/scalef.h",
+      "gitBlob": "11673317545d5437d890da2be4594585863422db",
+      "sha256": "3f6e736b730c9542df7f7182fb6031654b663c68b44b86345e7c6188d78d1c16"
+    },
+    {
+      "path": "simde/simde/x86/avx512/set.h",
+      "gitBlob": "1e681af688bdc343e4aece2131001762a9f77071",
+      "sha256": "01826ff0c3261411b9c5c5baea4c8cba291610f71c9b2e26a11acebedba2be94"
+    },
+    {
+      "path": "simde/simde/x86/avx512/set1.h",
+      "gitBlob": "82c9c8cca2e7042b6377d2ecffd3cb6d1ebe3f29",
+      "sha256": "13ff6d68386b0476c01304f017f60a519b7430eef406ed9490b3cb65faf705dc"
+    },
+    {
+      "path": "simde/simde/x86/avx512/set4.h",
+      "gitBlob": "379f829ccbd294522aec827f31bc5409f66e6c9d",
+      "sha256": "a03267e050b465c4e02daf709e4baaff063b72dd52db8d96dd7d4fe1615f27f5"
+    },
+    {
+      "path": "simde/simde/x86/avx512/setone.h",
+      "gitBlob": "087dbb56725195372d9dbfd5814525a7a959641a",
+      "sha256": "cc529372ca532972148ff1a5fc6c93145b15ae55fbadc7f3098376abfb9ef89a"
+    },
+    {
+      "path": "simde/simde/x86/avx512/setr.h",
+      "gitBlob": "c44bed46f8fd47da0ed92254edaa0f079b96d1cf",
+      "sha256": "fec4aa401eab261c539f7ae2ed71403402f3e15fec90d996b64b17c214ef0fc0"
+    },
+    {
+      "path": "simde/simde/x86/avx512/setr4.h",
+      "gitBlob": "7ee59214cfb2e77a49168a6911ebccb4c1a10d11",
+      "sha256": "c6ff48c15067dadd3af02d2d977d4537fb4b686578f449a473a418d99099a865"
+    },
+    {
+      "path": "simde/simde/x86/avx512/setzero.h",
+      "gitBlob": "c34381735ad0fbe271c2ef559ee2a83210174087",
+      "sha256": "12e497d7fc8af11c527b395b51ea13819aec687cd249129dc80d3257f6fb6234"
+    },
+    {
+      "path": "simde/simde/x86/avx512/shldv.h",
+      "gitBlob": "1cd38f1f60d497482e53e6a8038129317eecc2f7",
+      "sha256": "68fdc27dee9c2e47861e1d523c899ad98bbe23de9f6bd63d5f5888b2b39463cf"
+    },
+    {
+      "path": "simde/simde/x86/avx512/shuffle.h",
+      "gitBlob": "93fc577afac6a33d5aec51833e50d5aa1c5fb35c",
+      "sha256": "6b8c4b8e2b46549d2db7f8be369926f600f5bf1dbfee76731b59ae771ffbe7f4"
+    },
+    {
+      "path": "simde/simde/x86/avx512/sll.h",
+      "gitBlob": "8cc94464807b995dc34753e043c083001c7b030f",
+      "sha256": "056645dcbc10a42ced7493420aa5c2996eb206abeb933f17262592f77b6c7536"
+    },
+    {
+      "path": "simde/simde/x86/avx512/slli.h",
+      "gitBlob": "d2ad75b7a51ef2f85fd00a259fb5373d6feb4082",
+      "sha256": "c82b3f8facb983741e79888d25679e6f81ff16daf1e52ad1a92516d3147f22b8"
+    },
+    {
+      "path": "simde/simde/x86/avx512/sllv.h",
+      "gitBlob": "f4caa6eee4d9df07790ff1a3866f7255b729662a",
+      "sha256": "1728f0209a0e211158bdf63f60ea9ceec5ef59e6e9a19790df966dad12f3fa7c"
+    },
+    {
+      "path": "simde/simde/x86/avx512/sqrt.h",
+      "gitBlob": "cdc18ae589a2c746f72be9a9858de077978683a5",
+      "sha256": "978367b984e66fd90960f528252007cb58b1aca64a9f12a6d5779ba9c7d8666a"
+    },
+    {
+      "path": "simde/simde/x86/avx512/sra.h",
+      "gitBlob": "3a7512ddef440404de60fd9decb8202d29047819",
+      "sha256": "04cd7985602b21644c91c45c8e9daf09c47ea1da38152ebe6174dd88e4f9cce4"
+    },
+    {
+      "path": "simde/simde/x86/avx512/srai.h",
+      "gitBlob": "e7ba354aae6269823da26decabf835798f6e1695",
+      "sha256": "6183cd98418b8f1337bce956a79f0865289baf706707ab0fb681622deeb88e8e"
+    },
+    {
+      "path": "simde/simde/x86/avx512/srav.h",
+      "gitBlob": "9c811f5467eac17f9afc4bb0c26bcb9c634d5a84",
+      "sha256": "3685e91e68a7ffaecd4b2698b07616b2eb726c005fefefbf46956fcb327f2fe8"
+    },
+    {
+      "path": "simde/simde/x86/avx512/srl.h",
+      "gitBlob": "31e3fa17849ee1ad6c09520023657a0f7cb22a35",
+      "sha256": "a3a03500b5b1a048601538434cb848474cc9fd5505f622bd471dcf73a28b86a3"
+    },
+    {
+      "path": "simde/simde/x86/avx512/srli.h",
+      "gitBlob": "f240693b4c351c3c733ea9720fcaef442beb797b",
+      "sha256": "3fc9576e6ec94889703cf7a5b7eba207ac03e52f149452ca32c83259647ea320"
+    },
+    {
+      "path": "simde/simde/x86/avx512/srlv.h",
+      "gitBlob": "7b7f7747d472de26c085cda5511265e33a4feadb",
+      "sha256": "dd124b5bdeecc7c4830906017811d5822fefa6de590b82675f322fe333bc8512"
+    },
+    {
+      "path": "simde/simde/x86/avx512/store.h",
+      "gitBlob": "1f1538bc19cb21475c4d31ef36864744d19a2e6f",
+      "sha256": "03b19778a382e438cadfebf59eaf95c5acca1394e3861f0c4d23e38394779fae"
+    },
+    {
+      "path": "simde/simde/x86/avx512/storeu.h",
+      "gitBlob": "dee1db0916139cc2e485edcd1d0dd8bbfe56a3dc",
+      "sha256": "b8247035efbe6dbd0c3379d202b034a6788bf57714a52eff4d81f0165318d1e0"
+    },
+    {
+      "path": "simde/simde/x86/avx512/sub.h",
+      "gitBlob": "6e44d85a735a42cadac14d410cc378bac17bba05",
+      "sha256": "4457c0d32da23e35c0cd52ebbb3e52d7d7087d14b1a1e37b5dd7c19ec53db135"
+    },
+    {
+      "path": "simde/simde/x86/avx512/subs.h",
+      "gitBlob": "114ecf1ca1b2294209ad0c581f9a6e1cf9b397af",
+      "sha256": "c2510817ead7ff553321953da71d2cdc55aee01c71bad0c23430f752d6327fb8"
+    },
+    {
+      "path": "simde/simde/x86/avx512/ternarylogic.h",
+      "gitBlob": "c9a2f67c3cbc05a2c9ea184320ab92bc68cb8231",
+      "sha256": "35dfc3915387d4951137068dc5ec8f11877a047c285af08f18b07d6eb541dfa9"
+    },
+    {
+      "path": "simde/simde/x86/avx512/test.h",
+      "gitBlob": "0d3863416125206e109e420831f27bc62dbfb9c8",
+      "sha256": "4c7ab52ee01e626dc2e141353f0a28a39ee058a35de288a38d5a34c09fde8e64"
+    },
+    {
+      "path": "simde/simde/x86/avx512/testn.h",
+      "gitBlob": "4879235a270387f7d0307b4270c6d0774d574f05",
+      "sha256": "c99d0345128e37bb871216a540c52fec106ff9bf83256769b2cddc199d4e9ed7"
+    },
+    {
+      "path": "simde/simde/x86/avx512/types.h",
+      "gitBlob": "37a07e17eb48cf504abe0381d819b85d13e807a1",
+      "sha256": "dd6773d31fec7f30cde4f52d420015f221186f2d47afe1d1319da199e8ae4f05"
+    },
+    {
+      "path": "simde/simde/x86/avx512/unpackhi.h",
+      "gitBlob": "a67a153193da49eb456eff2c0b8237dd929875fe",
+      "sha256": "9218564390d134e4c7693f6a8128d539ff12dea1139ca10231e6aabb48093d96"
+    },
+    {
+      "path": "simde/simde/x86/avx512/unpacklo.h",
+      "gitBlob": "efaa61e97f339404a8e25a8cb85d0b5fad74e4fc",
+      "sha256": "785ac55eaa86fbfef4762abe4d28dff1c7d137058e105886866c8254464d479e"
+    },
+    {
+      "path": "simde/simde/x86/avx512/xor.h",
+      "gitBlob": "359ab1b06e8a8a820c8ca50d4ed88df4c00d660d",
+      "sha256": "7d29456f531d1633da67b6e5c6ff2fa1bc5204380cd3f4bbe924307dfda5a572"
+    },
+    {
+      "path": "simde/simde/x86/avx512/xorsign.h",
+      "gitBlob": "38fb5f94242d0cd8744b987a85e004a9216e7485",
+      "sha256": "de7cefdb5003635de2022845ef7f4c17db41200ff51777112f437d079818de87"
+    },
+    {
+      "path": "simde/simde/x86/clmul.h",
+      "gitBlob": "5ba97d7ab0c64fd6c63bb13f7126a94960656246",
+      "sha256": "4009bb81899f619f3f61782df634a8e917411c26e9cf13dd3dbbdf79214aace5"
+    },
+    {
+      "path": "simde/simde/x86/f16c.h",
+      "gitBlob": "51ba779acfdb685c9936a1aa01a7cb248645393b",
+      "sha256": "26305ecd09472585bfbbaeeb70531ce32da65107cc5bf6b9a0698d9e9d0290bb"
+    },
+    {
+      "path": "simde/simde/x86/fma.h",
+      "gitBlob": "6ed68d5bfc5780a294504a29eaffb408dc18dd76",
+      "sha256": "972c7dcc221fa427d299ecd666a9744c4cd5660b20210a470f5e20734c22e281"
+    },
+    {
+      "path": "simde/simde/x86/gfni.h",
+      "gitBlob": "d0dd6e046aeab25794af8db6c2cc5979bb6e58c0",
+      "sha256": "5756e4de9d80e841f005a9fb9ca027dc17ff60b814b38525031ec439d9b1d2fb"
+    },
+    {
+      "path": "simde/simde/x86/mmx.h",
+      "gitBlob": "b46bd93824fcad174115e4c6005eb0f374a50b3d",
+      "sha256": "e5a200247ccd8ee83cc3231cce4dba79c18d82c4a3c8cb0026dd1573ccacd851"
+    },
+    {
+      "path": "simde/simde/x86/sse.h",
+      "gitBlob": "f5311c14b7b31a11dd66669842b49d113e48895e",
+      "sha256": "fc2a778d1981f27d6456bcf355618a942b5bb0eaf52c75052042dc38e0bc32de"
+    },
+    {
+      "path": "simde/simde/x86/sse2.h",
+      "gitBlob": "d4bd1950ea58aaf957a302eeed16e257b3b068d3",
+      "sha256": "9ba6eb1e1df3547b6e435a1e895cb7a5846078e385c22a574e781fe17c02f2c6"
+    },
+    {
+      "path": "simde/simde/x86/sse3.h",
+      "gitBlob": "f46e2798a214b9d83bf46f75ec642ac539e962b0",
+      "sha256": "b80a28396b1b0a2ce35770208a44b90e73507e812dc338e3666c6cd42ba4f882"
+    },
+    {
+      "path": "simde/simde/x86/sse4.1.h",
+      "gitBlob": "57f1029c19f73397bcd87bd1cdc7b01e6050cd44",
+      "sha256": "6429a05a48be3109163fe039a9d75103eb6e8e17665521dd18c34903e66d85e3"
+    },
+    {
+      "path": "simde/simde/x86/sse4.2.h",
+      "gitBlob": "504fe2f0b9538423fb2a000c27fcec46f60044f9",
+      "sha256": "80a6cebda8f1d68253f9e5ad5068c3db56ca71a09b3ba04c30ed98e74882c415"
+    },
+    {
+      "path": "simde/simde/x86/ssse3.h",
+      "gitBlob": "9c88f016f127aad44569e97b2a1b106788c79ce3",
+      "sha256": "ba3807c73c8958c7f60e326fa7ca07f9931a99326f4b4cf5de618bc6fb66a1ce"
+    },
+    {
+      "path": "simde/simde/x86/svml.h",
+      "gitBlob": "81509e96ab112c7e5be6abbfd1ee24e078ee8faa",
+      "sha256": "d8b0cc976bebb9cb0dde6b4282d1c521c48935bea4e180b1bbb68deb40e6d287"
+    },
+    {
+      "path": "simde/simde/x86/xop.h",
+      "gitBlob": "8b83ed279301e99e7b9c31766434b1a205d62203",
+      "sha256": "0695b2df5b255e7c09e4fe78d7628e4e6679d8d820d265c122990017c9260c4b"
+    },
+    {
+      "path": "stdafx.cpp",
+      "gitBlob": "1509ca9aeb5e6d5a4b141798f509deba3bcbfea5",
+      "sha256": "93b51ae7c66495eb5c44e9858921fc7b86076d19080969a2c7dfbcd65bf9d9a0"
+    },
+    {
+      "path": "stdafx.h",
+      "gitBlob": "a389cdce13d69f08e2aa73386e045f44b5c7811b",
+      "sha256": "6a667c8822ca70cd8bc808f33a280639205f461390036af8786c3dca1f6a4528"
+    },
+    {
+      "path": "targetver.h",
+      "gitBlob": "87c0086de751bac3d47208b77d76b82d78f26702",
+      "sha256": "7f988ed4cd4fe1acdede1f014931a08c508cc82f9407bc2b869ec2195c10c9c9"
+    },
+    {
+      "path": "utf.cpp",
+      "gitBlob": "1e8b60d782e7c30c62091da3e08a7543494a6b75",
+      "sha256": "a43eac714b8e97e601b6fd1cd6e69501d51ea345ed412520045839fb4a86c7c6"
+    },
+    {
+      "path": "utf.h",
+      "gitBlob": "42cb3e5f0b2087bf1340ae8dd9cda7186238ef91",
+      "sha256": "2bbd3833a0bc5864480c804c2e86169d8513e6991a493d58b227a119d19683e3"
+    },
+    {
+      "path": "util.cpp",
+      "gitBlob": "fc421e9b73aed6dfea341f39195edb9d355e8b6b",
+      "sha256": "74153a520d40972e59cd1acf1d020ff09d11d2746911fd4a0ee5fdf5f68ea3dd"
+    },
+    {
+      "path": "util.h",
+      "gitBlob": "811f728fee4c435f1019cf0b525d5d8be901726f",
+      "sha256": "99159e6523ddd92abf89bdc0e421945296f16adaa8bb81ed561922178bf608d2"
+    },
+    {
+      "path": "validate.cpp",
+      "gitBlob": "c03b00d923ce8d726369d250f0646d2265ac55ae",
+      "sha256": "1b90b2853a3ea7271247b0a59fab476f444d73fad304e416389a794fea519c80"
+    }
+  ]
+}

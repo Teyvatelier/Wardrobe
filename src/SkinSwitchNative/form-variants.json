@@ -1,0 +1,194 @@
+[
+  {
+    "Character": "Furina",
+    "BaseTrigger": "3e215088",
+    "AlternateTrigger": "e05726e9",
+    "MenuTrigger": "098bced6",
+    "Transition": "CharacterArkheChange",
+    "Donors": [
+      {
+        "Target": "Avatar_Girl_Sword_Furina_Mat_Body",
+        "ObjectId": -5545389009218061727,
+        "Cab": "CAB-1fbc45e04ccf69ae7c1fc1c3c893cf4b",
+        "Properties": {
+          "_MainTex": "Avatar_Girl_Sword_Funingna_Tex_Body_Diffuse",
+          "_LightMapTex": "Avatar_Girl_Sword_Funingna_Tex_Body_Lightmap"
+        },
+        "Host": {
+          "Name": "Avatar_Girl_Sword_Funingna_Mat_Body",
+          "Character": "Furina",
+          "Aliases": [],
+          "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+          "Offset": 49483683,
+          "Length": 3984,
+          "Extent": 3984,
+          "Sha": "3621AE135E8ED967EF60208811640821D8BFEEE84C426AC9CF7B256425C4B057",
+          "Streaming": [
+            32749702,
+            72690
+          ],
+          "Persistent": [
+            32750032,
+            72690
+          ]
+        }
+      },
+      {
+        "Target": "Avatar_Girl_Sword_Furina_Mat_Dress",
+        "ObjectId": 1984852482620337586,
+        "Cab": "CAB-bcb1236420145d46d5dd0b836520b986",
+        "Properties": {
+          "_MainTex": "Avatar_Girl_Sword_Funingna_Tex_Body_Diffuse",
+          "_LightMapTex": "Avatar_Girl_Sword_Funingna_Tex_Body_Lightmap"
+        },
+        "Host": {
+          "Name": "Avatar_Girl_Sword_Funingna_Mat_Dress",
+          "Character": "Furina",
+          "Aliases": [],
+          "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+          "Offset": 49487667,
+          "Length": 3883,
+          "Extent": 3883,
+          "Sha": "1E5320370EAE2F79763BC540FC8152554FF009339ED6C5292F972BE1E4C02CB0",
+          "Streaming": [
+            32749714,
+            72691
+          ],
+          "Persistent": [
+            32750044,
+            72691
+          ]
+        }
+      },
+      {
+        "Target": "Avatar_Girl_Sword_Furina_Mat_EffectHair",
+        "ObjectId": 4864898711355078967,
+        "Cab": "CAB-232a4e3d981f823ecf1877f2f64086e3",
+        "Properties": {
+          "_MainTex": "Avatar_Girl_Sword_Funingna_Tex_EffectHair_Diffuse",
+          "_LightMapTex": "Avatar_Girl_Sword_Funingna_Tex_EffectHair_Lightmap"
+        },
+        "Host": {
+          "Name": "Avatar_Girl_Sword_Funingna_Mat_Effect",
+          "Character": "Furina",
+          "Aliases": [],
+          "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+          "Offset": 49491550,
+          "Length": 3754,
+          "Extent": 3754,
+          "Sha": "3430FEBD67326058C38A9DCD8DE9498EB7DF5C8164C96351C77B66EEA92A12D7",
+          "Streaming": [
+            32749726,
+            72692
+          ],
+          "Persistent": [
+            32750056,
+            72692
+          ]
+        }
+      },
+      {
+        "Target": "Avatar_Girl_Sword_Furina_Mat_Face",
+        "ObjectId": -2703030115250628552,
+        "Cab": "CAB-8a58f85bae22e9c24641202a6ae1a48e",
+        "Properties": {
+          "_MainTex": "Avatar_Girl_Sword_Funingna_Tex_Face_Diffuse"
+        },
+        "Host": {
+          "Name": "Avatar_Girl_Sword_Funingna_Mat_Face",
+          "Character": "Furina",
+          "Aliases": [],
+          "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+          "Offset": 49495304,
+          "Length": 3686,
+          "Extent": 3686,
+          "Sha": "EDF7C9BE4BFCB11684B470690020C2A8918DE7C55E182D907CDD5E31D15098C4",
+          "Streaming": [
+            32749738,
+            72693
+          ],
+          "Persistent": [
+            32750068,
+            72693
+          ]
+        }
+      },
+      {
+        "Target": "Avatar_Girl_Sword_Furina_Mat_Hair",
+        "ObjectId": -5869131141098173006,
+        "Cab": "CAB-699aa04e7ebed5a6444caf3e852b9a95",
+        "Properties": {
+          "_MainTex": "Avatar_Girl_Sword_Funingna_Tex_Hair_Diffuse",
+          "_LightMapTex": "Avatar_Girl_Sword_Funingna_Tex_Hair_Lightmap"
+        },
+        "Host": {
+          "Name": "Avatar_Girl_Sword_Funingna_Mat_Hair",
+          "Character": "Furina",
+          "Aliases": [],
+          "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+          "Offset": 49498990,
+          "Length": 3674,
+          "Extent": 3674,
+          "Sha": "C4A2590EA3D014BCA8EEF5C4CCE740D327EAF753E297C48D48A1D39DC50E3B76",
+          "Streaming": [
+            32749750,
+            72694
+          ],
+          "Persistent": [
+            32750080,
+            72694
+          ]
+        }
+      }
+    ],
+    "Templates": {
+      "Avatar_Girl_Sword_Funingna_Tex_Body_Diffuse": {
+        "File": "StreamingAssets/AssetBundles/blocks/00/12271586.blk",
+        "Offset": 636597,
+        "Length": 896628,
+        "Sha": "5236D7F2EDA701B4E0EE61E11380A0E8C66541472364B35DB4287B8ADE60ABFB"
+      },
+      "Avatar_Girl_Sword_Funingna_Tex_Body_Lightmap": {
+        "File": "StreamingAssets/AssetBundles/blocks/00/12271586.blk",
+        "Offset": 1533225,
+        "Length": 410116,
+        "Sha": "9A4928C2E1EFB7B66F8456EAC9EA5AA4847DB90438DA9988F40435EC6F3DCF19"
+      },
+      "Avatar_Girl_Sword_Funingna_Tex_EffectHair_Diffuse": {
+        "File": "StreamingAssets/AssetBundles/blocks/00/12271586.blk",
+        "Offset": 1943341,
+        "Length": 593477,
+        "Sha": "D63A74A35964630980CEAF947724CB760F2540641784C219A13607A5A8ABCA0E"
+      },
+      "Avatar_Girl_Sword_Funingna_Tex_EffectHair_Lightmap": {
+        "File": "StreamingAssets/AssetBundles/blocks/00/12271586.blk",
+        "Offset": 2536818,
+        "Length": 104330,
+        "Sha": "960BA8B68228C02374F9ACABFEAE84A83FD23482AA6CC080D18C33ECD1D027C0"
+      },
+      "Avatar_Girl_Sword_Funingna_Tex_Face_Diffuse": {
+        "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+        "Offset": 8111484,
+        "Length": 252925,
+        "Sha": "814DAC1DC68F161032D1935D456EA8D97F7C7CDDFFF7C19C2D18092898B3A27E"
+      },
+      "Avatar_Girl_Sword_Funingna_Tex_Hair_Diffuse": {
+        "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+        "Offset": 7301176,
+        "Length": 692426,
+        "Sha": "2E56CE755F04160C60150C7D66C679ED0182711BF547C02B15A739A271BF1E3A"
+      },
+      "Avatar_Girl_Sword_Funingna_Tex_Hair_Lightmap": {
+        "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+        "Offset": 6928309,
+        "Length": 372867,
+        "Sha": "F69BC9FBA1F6C33143ED37CA5A4D1CDEC2D9F3E2B2463AA9EA071A8D27FAE3DD"
+      }
+    },
+    "Files": {
+      "StreamingAssets/AssetBundles/blocks/00/12271586.blk": "A326FD62E3F1C9397BE827653FBB6B09EB5A40690DA5871D26FD9B57726BF892",
+      "StreamingAssets/AssetBundles/blocks/00/10418262.blk": "35CB42E96479D27285E79292D0BE870BBDAC130F008148929B5F929B5F2E4F3E",
+      "StreamingAssets/AssetBundles/blocks/00/06636566.blk": "529517E3DEAEE5230D8FC1D5622EF069FF9E05EAF2E8DC452A5F9D7DDEBE136A"
+    }
+  }
+]

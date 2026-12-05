@@ -1,0 +1,358 @@
+{
+  "Version": "7.2.0",
+  "Files": {
+    "StreamingAssets/AssetBundles/blocks/00/00035183.blk": "4EAA02A9B13457E2834870CD5830EBE07E941D1B64721092D4D9C648C847069E",
+    "StreamingAssets/AssetBundles/blocks/00/06636566.blk": "529517E3DEAEE5230D8FC1D5622EF069FF9E05EAF2E8DC452A5F9D7DDEBE136A",
+    "StreamingAssets/AssetBundles/blocks/00/12271586.blk": "A326FD62E3F1C9397BE827653FBB6B09EB5A40690DA5871D26FD9B57726BF892",
+    "StreamingAssets/AssetBundles/blocks/00/16750066.blk": "30CBFE9260491FF2473D81B0EE05D12B4163ABC413DA128C0CB30D0910002CF7",
+    "StreamingAssets/AssetBundles/blocks/00/31049740.blk": "A5FDC46D5F7CB79812160D4A73B10048E593ADB239E7B3555C2E5B491138021B",
+    "Persistent/AssetBundles/blocks/00/31049740.blk": "2525DC8524647200AA09FBCEFD3F3BB6BC1FC8B71F0DEFB176EF5BF2D4933707",
+    "StreamingAssets/AssetBundles/blocks/00/00637927.blk": "CAC4FD97B475ACDF9285293EA24C37B47239E48E7733788755B2E8DE2BEACA3D",
+    "StreamingAssets/AssetBundles/blocks/00/16750158.blk": "F045233520643C207725C821973BDCFD4F37E61E259C2D53797FE697CC2B61C9"
+  },
+  "MaterialTemplates": {
+    "Avatar_Girl_Sword_Furina_Heightmap": {
+      "File": "StreamingAssets/AssetBundles/blocks/00/00035183.blk",
+      "Offset": 6170364, "Length": 73413,
+      "Sha": "9799A1B0D8FF5F34FB7D0B578E6E149AA9EE0472D0780F29BDF689A2170FDA90"
+    },
+    "Avatar_Lady_Pole_Arlecchino_Heightmap": {
+      "File": "StreamingAssets/AssetBundles/blocks/00/01563288.blk",
+      "Offset": 24000183, "Length": 136509,
+      "Sha": "D4C6A65791881C33EBD08D464BCA2E983BFCC9C565ECC3B032407F72887AF240"
+    }
+  },
+  "Targets": [
+    {
+      "Name": "Avatar_Lady_Pole_Arlecchino_Tex_Body_NormalMap", "Character": "Arlecchino",
+      "Aliases": ["ArlecchinoBodyNormalMap"],
+      "File": "StreamingAssets/AssetBundles/blocks/00/11764179.blk",
+      "Offset": 13480185, "Length": 3957, "Extent": 3957,
+      "Sha": "27091639F02B3C378A196EEF8DF08CE87C95542A43365487BB3DDB816F55F105",
+      "Streaming": [34017630,438315], "Persistent": [34018776,438315],
+      "Binding": {"Material":"Avatar_Lady_Pole_Arlecchino_Mat_Body","Template":"Avatar_Lady_Pole_Arlecchino_Heightmap"}
+    },
+    {
+      "Name": "Avatar_Lady_Pole_Arlecchino_Tex_Hair_NormalMap", "Character": "Arlecchino",
+      "Aliases": ["ArlecchinoHeadNormalMap"],
+      "File": "StreamingAssets/AssetBundles/blocks/00/11764179.blk",
+      "Offset": 13484142, "Length": 3689, "Extent": 3689,
+      "Sha": "78B59F9DC00967D8471FABE60477B6525EAEC9794A89D03DE426C1206AEAE48A",
+      "Streaming": [34017642,438318], "Persistent": [34018788,438318],
+      "Binding": {"Material":"Avatar_Lady_Pole_Arlecchino_Mat_Hair","Template":"Avatar_Lady_Pole_Arlecchino_Heightmap"}
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Body_NormalMap", "Character": "Furina",
+      "Aliases": ["FurinaBodyNormalMap","FurinaWhiteBodyNormalMap"],
+      "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+      "Offset": 49502664, "Length": 3930, "Extent": 3930,
+      "Sha": "6FBDB48AF7E9237C591A542DD3AB350F27A76B18C5E7220DE05CC0546255A00C",
+      "Streaming": [32749762,72706], "Persistent": [32750092,72706],
+      "Binding": {"Material":"Avatar_Girl_Sword_Furina_Mat_Body","Template":"Avatar_Girl_Sword_Furina_Heightmap"}
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Hair_NormalMap", "Character": "Furina",
+      "Aliases": ["FurinaHeadNormalMap","FurinaWhiteHeadNormalMap"],
+      "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+      "Offset": 49517457, "Length": 3942, "Extent": 3942,
+      "Sha": "EC887B69164F72E2500D5FDB05D16D6F4465DA51DDC30C9037564CE0FCC2617C",
+      "Streaming": [32749810,72710], "Persistent": [32750140,72710],
+      "Binding": {"Material":"Avatar_Girl_Sword_Furina_Mat_Hair","Template":"Avatar_Girl_Sword_Furina_Heightmap"}
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Dress_Lightmap", "Character": "Furina",
+      "Aliases": ["FurinaDressLightMap","FurinaWhiteDressLightMap"],
+      "File": "StreamingAssets/AssetBundles/blocks/00/10418262.blk",
+      "Offset": 49506594, "Length": 3890, "Extent": 3890,
+      "Sha": "29C9EFC9250BC55601ECF670E266C878A2884306669AF5CB12BB2A3C9F2CF5D3",
+      "Streaming": [32749774,72707], "Persistent": [32750104,72707],
+      "Binding": {"Material":"Avatar_Girl_Sword_Furina_Mat_Dress","Template":"Avatar_Girl_Sword_Furina_Tex_Body_Lightmap","Property":"_LightMapTex"}
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Body_Lightmap",
+      "Character": "Furina",
+      "Aliases": [
+        "FurinaBodyLightMap",
+        "FurinaWhiteBodyLightMap"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+      "Offset": 8364409,
+      "Length": 408876,
+      "Extent": 68201,
+      "Sha": "4F2C1161C80AF2B1E15D49BCCBDF8FD8B9C6D3C151A1915B8988A41DCE4044C4",
+      "Streaming": [
+        32858214,
+        72712
+      ],
+      "Persistent": [
+        32858520,
+        72712
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse",
+      "Character": "Furina",
+      "Aliases": [
+        "FurinaBodyDiffuse",
+        "FurinaWhiteBodyDiffuse"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+      "Offset": 8804158,
+      "Length": 898898,
+      "Extent": 153106,
+      "Sha": "921DE3307A8E14DD751E671AAB713BA126E04B776532163762B28DF16EF2CC10",
+      "Streaming": [
+        32858250,
+        72711
+      ],
+      "Persistent": [
+        32858556,
+        72711
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Hair_Diffuse",
+      "Character": "Furina",
+      "Aliases": [
+        "FurinaHeadDiffuse",
+        "FurinaWhiteHeadDiffuse"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+      "Offset": 9704417,
+      "Length": 690542,
+      "Extent": 103957,
+      "Sha": "297D7692FFFFE13AD0DEC750F2FA82E4B9FAD3D1913D164518FA47CEAF36F69D",
+      "Streaming": [
+        32858274,
+        72718
+      ],
+      "Persistent": [
+        32858580,
+        72718
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Hair_Lightmap",
+      "Character": "Furina",
+      "Aliases": [
+        "FurinaHeadLightMap",
+        "FurinaWhiteHeadLightMap"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+      "Offset": 10394959,
+      "Length": 386362,
+      "Extent": 61412,
+      "Sha": "882E691F50C402101EE458A6DE494A150D09D16FFC749884FE977AABBA7C22B4",
+      "Streaming": [
+        32858286,
+        72719
+      ],
+      "Persistent": [
+        32858592,
+        72719
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_Face_Diffuse",
+      "Character": "Furina",
+      "Aliases": [
+        "FurinaFaceHeadDiffuse",
+        "FurinaWhiteFaceHeadDiffuse",
+        "FurinaWhiteFaceDiffuse"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/06636566.blk",
+      "Offset": 10805452,
+      "Length": 252922,
+      "Extent": 18617,
+      "Sha": "B23533C2EA8426E61097A8A57AE066A22B610BE9133FBA355DD950EB53C1C063",
+      "Streaming": [
+        32858310,
+        72717
+      ],
+      "Persistent": [
+        32858616,
+        72717
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_EffectHair_Diffuse",
+      "Character": "Furina",
+      "Aliases": [
+        "FurinaPonytailHeadDiffuse",
+        "FurinaWhitePonytailHeadDiffuse",
+        "FurinaWhiteHairADiffuse"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/12271586.blk",
+      "Offset": 2641148,
+      "Length": 593472,
+      "Extent": 70005,
+      "Sha": "5F16FA11C99874C889935D29D3DEB2FA43DD54FBEBEB349F860768A7C8C21C01",
+      "Streaming": [
+        33490330,
+        72715
+      ],
+      "Persistent": [
+        33490656,
+        72715
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Sword_Furina_Tex_EffectHair_Lightmap",
+      "Character": "Furina",
+      "Aliases": [
+        "FurinaPonytailHeadLightMap",
+        "FurinaWhitePonytailHeadLightMap",
+        "FurinaWhiteHairALightMap"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/12271586.blk",
+      "Offset": 3234620,
+      "Length": 104149,
+      "Extent": 14506,
+      "Sha": "8026C9F7D5E0FB84ED76B28E41DB1DC85F6BD20AECF965507B788D1537BADBCC",
+      "Streaming": [
+        33490342,
+        72716
+      ],
+      "Persistent": [
+        33490668,
+        72716
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Pole_Hutao_Tex_Body_Diffuse",
+      "Character": "HuTao",
+      "Aliases": [
+        "HuTaoBodyDiffuse"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/16750066.blk",
+      "Offset": 14106528,
+      "Length": 510239,
+      "Extent": 82745,
+      "Sha": "2264F0159F279D1B7F3DCFC3AA019A6E97E88CB26997E54E6DDBC7AE266B080A",
+      "Streaming": [
+        47502598,
+        431029
+      ],
+      "Persistent": [
+        47503092,
+        431029
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Pole_Hutao_Tex_Body_Lightmap",
+      "Character": "HuTao",
+      "Aliases": [
+        "HuTaoBodyLightMap"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/16750066.blk",
+      "Offset": 14616767,
+      "Length": 313308,
+      "Extent": 39887,
+      "Sha": "CE18659CF133EE7345D6C98E039710865C88B48C2F5FC766626FBF5956DB7225",
+      "Streaming": [
+        47502610,
+        431030
+      ],
+      "Persistent": [
+        47503104,
+        431030
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Pole_Hutao_Tex_Face_Diffuse",
+      "Character": "HuTao",
+      "Aliases": [
+        "HuTaoFaceHeadDiffuse"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/16750066.blk",
+      "Offset": 14930075,
+      "Length": 311879,
+      "Extent": 19227,
+      "Sha": "1A33CEA04CB6CE368F0F1C6CD77AB388FA7E398E54B02A0A4AE43B14848DFADC",
+      "Streaming": [
+        47502622,
+        431031
+      ],
+      "Persistent": [
+        47503116,
+        431031
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Pole_Hutao_Tex_Hair_Diffuse",
+      "Character": "HuTao",
+      "Aliases": [
+        "HuTaoHeadDiffuse"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/16750066.blk",
+      "Offset": 15241954,
+      "Length": 581007,
+      "Extent": 105759,
+      "Sha": "8FE6FA5057DAEFB485E42B8DDF7C3952D7A37608126EC424B0EB65FB8ABC7818",
+      "Streaming": [
+        47502634,
+        431032
+      ],
+      "Persistent": [
+        47503128,
+        431032
+      ]
+    },
+    {
+      "Name": "Avatar_Girl_Pole_Hutao_Tex_Hair_Lightmap",
+      "Character": "HuTao",
+      "Aliases": [
+        "HuTaoHeadLightMap"
+      ],
+      "File": "StreamingAssets/AssetBundles/blocks/00/16750066.blk",
+      "Offset": 15822961,
+      "Length": 174850,
+      "Extent": 17766,
+      "Sha": "6C3DCFFDBDFC0095C0E307C3F7011C37D0AD46BB51BD1B044A41D4DBAE6533B1",
+      "Streaming": [
+        47502646,
+        431033
+      ],
+      "Persistent": [
+        47503140,
+        431033
+      ]
+    },
+    {
+      "Name": "Furina_BodyMeshes",
+      "Character": "Furina",
+      "Aliases": [],
+      "File": "StreamingAssets/AssetBundles/blocks/00/00637927.blk",
+      "Offset": 12660674,
+      "Length": 1698214,
+      "Extent": 806352,
+      "Sha": "AAFEAF0A2DEE01D44FDB8890CE06EDC9440351D444F34F4ABE6323083FB77159",
+      "Streaming": [
+        31879978,
+        432927
+      ],
+      "Persistent": [
+        31880308,
+        432927
+      ]
+    },
+    {
+      "Name": "HuTao_BodyMeshes",
+      "Character": "HuTao",
+      "Aliases": [],
+      "File": "StreamingAssets/AssetBundles/blocks/00/16750158.blk",
+      "Offset": 28513894,
+      "Length": 1010058,
+      "Extent": 371824,
+      "Sha": "0B869AB87D592E242B21FA0ECC77EFEF36DECB36BF8CD3E5823E577D3CBCC294",
+      "Streaming": [
+        33928814,
+        431027
+      ],
+      "Persistent": [
+        33929960,
+        431027
+      ]
+    }
+  ]
+}

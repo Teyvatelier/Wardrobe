@@ -1,0 +1,91 @@
+[
+  {
+    "Assets": [
+      {
+        "Name": "CharacterArkheChange",
+        "Character": "Furina",
+        "Aliases": [],
+        "File": "StreamingAssets/AssetBundles/blocks/00/00035183.blk",
+        "Offset": 6093682,
+        "Length": 1438,
+        "Extent": 1438,
+        "Sha": "4055E9508EAAB9A2D786A39267363379FCF7D5562A361762E3BD7AF60E9FD5CB",
+        "Streaming": [
+          32870282,
+          30039
+        ],
+        "Persistent": [
+          32870588,
+          30039
+        ]
+      },
+      {
+        "Name": "CharacterArkheReSet",
+        "Character": "Furina",
+        "Aliases": [],
+        "File": "StreamingAssets/AssetBundles/blocks/00/00035183.blk",
+        "Offset": 6168795,
+        "Length": 1569,
+        "Extent": 1569,
+        "Sha": "7654C4E9A213AE8068AB864998BD3E449C69BF120855F4BA1838AA7FE1DE9B27",
+        "Streaming": [
+          32870306,
+          30040
+        ],
+        "Persistent": [
+          32870612,
+          30040
+        ]
+      }
+    ],
+    "Materials": {
+      "Avatar_Girl_Sword_Furina_Mat_Body": {
+        "_MainTex": [
+          "Avatar_Girl_Sword_Furina_Mat_Body_Tex_Diffuse_72706",
+          "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse"
+        ],
+        "_LightMapTex": [
+          "Avatar_Girl_Sword_Furina_Mat_Body_Tex_LightMap_72706",
+          "Avatar_Girl_Sword_Furina_Tex_Body_Lightmap"
+        ],
+        "_NormalPackageMap": [
+          "Avatar_Girl_Sword_Furina_Tex_Body_NormalMap"
+        ]
+      },
+      "Avatar_Girl_Sword_Furina_Mat_Dress": {
+        "_MainTex": [
+          "Avatar_Girl_Sword_Furina_Mat_Dress_Tex_Diffuse_72707",
+          "Avatar_Girl_Sword_Furina_Tex_Body_Diffuse"
+        ],
+        "_LightMapTex": [
+          "Avatar_Girl_Sword_Furina_Tex_Dress_Lightmap",
+          "Avatar_Girl_Sword_Furina_Tex_Body_Lightmap"
+        ]
+      },
+      "Avatar_Girl_Sword_Furina_Mat_EffectHair": {
+        "_MainTex": [
+          "Avatar_Girl_Sword_Furina_Tex_EffectHair_Diffuse"
+        ],
+        "_LightMapTex": [
+          "Avatar_Girl_Sword_Furina_Tex_EffectHair_Lightmap"
+        ]
+      },
+      "Avatar_Girl_Sword_Furina_Mat_Face": {
+        "_MainTex": [
+          "Avatar_Girl_Sword_Furina_Tex_Face_Diffuse"
+        ]
+      },
+      "Avatar_Girl_Sword_Furina_Mat_Hair": {
+        "_MainTex": [
+          "Avatar_Girl_Sword_Furina_Tex_Hair_Diffuse"
+        ],
+        "_LightMapTex": [
+          "Avatar_Girl_Sword_Furina_Tex_Hair_Lightmap"
+        ],
+        "_NormalPackageMap": [
+          "Avatar_Girl_Sword_Furina_Tex_Hair_NormalMap"
+        ]
+      }
+    }
+  }
+]

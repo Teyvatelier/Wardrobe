@@ -1,0 +1,25 @@
+name: Check Windows build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Check localization
+        run: dotnet run --project src/SkinSwitchNative/tests/WardrobeCheck.csproj -- --languages
+      - name: Check outfit imports
+        run: dotnet run --project src/SkinSwitchNative/tests/WardrobeCheck.csproj -- --import-patterns
+      - name: Package the Windows app
+        run: ./Build-Release.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Genshin-Wardrobe-Windows-x64
+          path: |
+            release/Genshin-Wardrobe-Windows-x64.exe
+            release/Genshin-Wardrobe-Windows-x64.zip
+          if-no-files-found: error

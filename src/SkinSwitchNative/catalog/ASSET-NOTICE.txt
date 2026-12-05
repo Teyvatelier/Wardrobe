@@ -1,0 +1,7 @@
+The reference metadata in characters.json and other-objects.json is derived from
+the player, NPC, enemy, weapon, skill and miscellaneous collections of GI-Model-Importer-Assets. That collection
+includes the GNU General Public License, version 3. Its text is in LICENSE in
+this directory. Additional draw identifiers and material bindings are calculated
+from the verified stock mesh streams, textures and renderer tables for the supported game version.
+The shipped catalog contains identifiers and model layouts.
+Original character textures, meshes and the external mod loader are separate.

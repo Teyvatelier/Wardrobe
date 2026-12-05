@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="tests/**/*.cs;catalog/**/*.cs"/>
+    <InternalsVisibleTo Include="WardrobeCheck"/>
+    <InternalsVisibleTo Include="CatalogBuilder"/>
+    <EmbeddedResource Include="targets.json" LogicalName="targets.json"/>
+    <EmbeddedResource Include="en.json" LogicalName="en.json"/>
+    <EmbeddedResource Include="translations/uk.json" LogicalName="legacy-report-uk.json"/>
+    <None Update="en.json;translations/uk.json;translations/README.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <EmbeddedResource Include="characters.json" LogicalName="characters.json" Condition="Exists('characters.json')"/>
+    <EmbeddedResource Include="character-names.json" LogicalName="character-names.json"/>
+    <EmbeddedResource Include="other-objects.json" LogicalName="other-objects.json"/>
+    <EmbeddedResource Include="materials.json" LogicalName="materials.json"/>
+    <EmbeddedResource Include="transparency.json" LogicalName="transparency.json" Condition="Exists('transparency.json')"/>
+    <EmbeddedResource Include="preview-faces.json" LogicalName="preview-faces.json"/>
+    <EmbeddedResource Include="forms.json" LogicalName="forms.json"/>
+    <EmbeddedResource Include="form-variants.json" LogicalName="form-variants.json"/>
+    <None Update="ResourceIO/AnimeStudio/AnimeStudio.Ooz.dll" TargetPath="AnimeStudio.Ooz.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <None Include="../../LICENSE;../../THIRD_PARTY_NOTICES.md;../../licenses/*.txt" LinkBase="licenses" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>
+    <None Condition="'$(SelfContained)' == 'true'" Include="$(MSBuildToolsPath)/../../LICENSE.txt" TargetPath="licenses/Microsoft-NET-LICENSE.txt" CopyToPublishDirectory="PreserveNewest"/>
+    <None Condition="'$(SelfContained)' == 'true'" Include="$(MSBuildToolsPath)/../../ThirdPartyNotices.txt" TargetPath="licenses/Microsoft-NET-ThirdPartyNotices.txt" CopyToPublishDirectory="PreserveNewest"/>
+    <None Update="catalog/ASSET-NOTICE.txt" TargetPath="licenses/ASSET-NOTICE.txt" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>
